@@ -1,0 +1,2001 @@
+pos,name,artist,duration,estimated start time
+1,Bohemian Rhapsody,Queen,354,2026-12-31 23:52:44
+2,Piano Man,Billy Joel,339,2026-12-31 23:46:15
+3,Hotel California - 2013 Remaster,Eagles,391,2026-12-31 23:38:45
+4,Fix You,Coldplay,277,2026-12-31 23:33:26
+5,Black,Pearl Jam,343,2026-12-31 23:26:53
+6,Avond,Boudewijn de Groot,274,2026-12-31 23:21:37
+7,Roller Coaster,Danny Vera,270,2026-12-31 23:16:27
+8,Stairway to Heaven - Remaster,Led Zeppelin,483,2026-12-31 23:07:12
+9,Wish You Were Here,Pink Floyd,338,2026-12-31 23:00:44
+10,Jolene,Dolly Parton,163,2026-12-31 22:57:36
+11,Brothers In Arms - Remastered 1996,Dire Straits,420,2026-12-31 22:49:33
+12,Sultans of Swing,Dire Straits,349,2026-12-31 22:42:52
+13,Purple Rain,Prince,522,2026-12-31 22:32:53
+14,Nothing Else Matters - Remastered 2021,Metallica,389,2026-12-31 22:25:26
+15,November Rain,Guns N' Roses,536,2026-12-31 22:15:10
+16,Comfortably Numb,Pink Floyd,382,2026-12-31 22:07:51
+17,Telegraph Road,Dire Straits,858,2026-12-31 21:51:25
+18,Soldier On,DI-RECT,208,2026-12-31 21:47:26
+19,Love of My Life,Queen,219,2026-12-31 21:43:15
+20,Radar Love,Golden Earring,387,2026-12-31 21:35:50
+21,A Forest,The Cure,355,2026-12-31 21:29:03
+22,The Chain - 2004 Remaster,Fleetwood Mac,270,2026-12-31 21:23:53
+23,Oceaan,Racoon,165,2026-12-31 21:20:43
+24,Child in Time - 1995 Remaster,Deep Purple,613,2026-12-31 21:08:58
+25,Shine On You Crazy Diamond (Pts. 1-5),Pink Floyd,813,2026-12-31 20:53:25
+26,Africa,TOTO,295,2026-12-31 20:47:45
+27,God Only Knows,The Beach Boys,175,2026-12-31 20:44:24
+28,"""Heroes"" - 2017 Remaster",David Bowie,371,2026-12-31 20:37:18
+29,Go Your Own Way,Fleetwood Mac,216,2026-12-31 20:33:09
+30,One,Metallica,446,2026-12-31 20:24:36
+31,The Sound of Silence,Disturbed,248,2026-12-31 20:19:51
+32,Smells Like Teen Spirit,Nirvana,302,2026-12-31 20:14:04
+33,In the Air Tonight - 2015 Remaster,Phil Collins,336,2026-12-31 20:07:38
+34,Creep,Radiohead,239,2026-12-31 20:03:03
+35,In the End,Linkin Park,217,2026-12-31 19:58:54
+36,Over De Muur,Klein Orkest,209,2026-12-31 19:54:53
+37,Master of Puppets (Remastered),Metallica,515,2026-12-31 19:45:01
+38,Impossible (Orchestral Version) [Live at Abbey Road],Nothing But Thieves,250,2026-12-31 19:40:14
+39,Thunderstruck,AC/DC,292,2026-12-31 19:34:38
+40,Innuendo,Queen,392,2026-12-31 19:27:07
+41,Enter Sandman - Remastered 2021,Metallica,332,2026-12-31 19:20:46
+42,Cold Little Heart,Michael Kiwanuka,598,2026-12-31 19:09:20
+43,Mr. Brightside,The Killers,223,2026-12-31 19:05:04
+44,The River,Bruce Springsteen,299,2026-12-31 18:59:20
+45,Viva La Vida,Coldplay,242,2026-12-31 18:54:41
+46,Het Dorp,Wim Sonneveld,194,2026-12-31 18:50:58
+47,Yellow,Coldplay,267,2026-12-31 18:45:51
+48,Paradise By the Dashboard Light,Meat Loaf,509,2026-12-31 18:36:06
+49,Dancing Queen,ABBA,230,2026-12-31 18:31:42
+50,Killing In the Name,Rage Against The Machine,314,2026-12-31 18:25:41
+51,Zombie,The Cranberries,308,2026-12-31 18:19:48
+52,Who Wants To Live Forever,Queen,297,2026-12-31 18:14:06
+53,Just Breathe,Pearl Jam,216,2026-12-31 18:09:58
+54,Iris,The Goo Goo Dolls,290,2026-12-31 18:04:25
+55,Sweet Child O' Mine,Guns N' Roses,356,2026-12-31 17:57:36
+56,Flappie,Youp van 't Hek,211,2026-12-31 17:53:34
+57,Lose Yourself,Eminem,326,2026-12-31 17:47:19
+58,School,Supertramp,335,2026-12-31 17:40:54
+59,Fool's Overture,Supertramp,655,2026-12-31 17:28:21
+60,Back To Black,Amy Winehouse,240,2026-12-31 17:23:44
+61,The Sound of Silence,Simon & Garfunkel,185,2026-12-31 17:20:12
+62,Old and Wise,The Alan Parsons Project,299,2026-12-31 17:14:29
+63,Shallow,Lady Gaga,216,2026-12-31 17:10:21
+64,Sunday Bloody Sunday,U2,280,2026-12-31 17:05:00
+65,Papa,Stef Bos,193,2026-12-31 17:01:18
+66,Imagine - Remastered 2010,John Lennon,188,2026-12-31 16:57:42
+67,With Or Without You,U2,296,2026-12-31 16:52:02
+68,Enjoy the Silence,Depeche Mode,255,2026-12-31 16:47:09
+69,Hurt,Johnny Cash,217,2026-12-31 16:43:00
+70,Another Love,Tom Odell,244,2026-12-31 16:38:20
+71,Islands In the Stream,Dolly Parton,252,2026-12-31 16:33:30
+72,The Show Must Go On,Queen,276,2026-12-31 16:28:14
+73,Het Regent Zonnestralen,Acda en de Munnik,226,2026-12-31 16:23:54
+74,Uprising,Muse,305,2026-12-31 16:18:04
+75,Lola Montez,Volbeat,268,2026-12-31 16:12:56
+76,Don't Stop Believin',Journey,249,2026-12-31 16:08:10
+77,Running Up That Hill (A Deal With God),Kate Bush,299,2026-12-31 16:02:27
+78,Billie Jean,Michael Jackson,294,2026-12-31 15:56:49
+79,Don't Look Back In Anger,Oasis,288,2026-12-31 15:51:19
+80,Bitter Sweet Symphony - Remastered 2016,The Verve,357,2026-12-31 15:44:28
+81,Iron Sky,Paolo Nutini,373,2026-12-31 15:37:20
+82,Landslide,Fleetwood Mac,199,2026-12-31 15:33:30
+83,Wuthering Heights,Kate Bush,269,2026-12-31 15:28:21
+84,Angels,Robbie Williams,265,2026-12-31 15:23:17
+85,Somebody to Love,George Michael,319,2026-12-31 15:17:10
+86,Brabant,Guus Meeuwis,210,2026-12-31 15:13:09
+87,Money For Nothing - Remastered 1996,Dire Straits,505,2026-12-31 15:03:28
+88,Mr. Blue Sky,Electric Light Orchestra,304,2026-12-31 14:57:39
+89,Somebody To Love,Queen,297,2026-12-31 14:51:58
+90,Rein Me In (with Olivia Dean),Sam Fender,339,2026-12-31 14:45:28
+91,Knights of Cydonia,Muse,366,2026-12-31 14:38:27
+92,Blackbird - Remastered 2009,The Beatles,138,2026-12-31 14:35:48
+93,Belfast Child,Simple Minds,404,2026-12-31 14:28:04
+94,Bridge Over Troubled Water,Simon & Garfunkel,296,2026-12-31 14:22:24
+95,Alive,Pearl Jam,341,2026-12-31 14:15:52
+96,Have You Ever Seen The Rain,Creedence Clearwater Revival,160,2026-12-31 14:12:48
+97,Sign of the Times,Harry Styles,341,2026-12-31 14:06:16
+98,Wonderwall,Oasis,259,2026-12-31 14:01:19
+99,Don't Stop Me Now,Queen,209,2026-12-31 13:57:18
+100,Deutschland,Rammstein,322,2026-12-31 13:51:08
+101,Private Investigations,Dire Straits,406,2026-12-31 13:43:22
+102,Careless Whisper,George Michael,300,2026-12-31 13:37:37
+103,The Winner Takes It All,ABBA,295,2026-12-31 13:31:58
+104,The Scientist,Coldplay,310,2026-12-31 13:26:03
+105,Phantom Of The Opera,Floor Jansen,244,2026-12-31 13:21:22
+106,Let It Be - Remastered 2009,The Beatles,243,2026-12-31 13:16:43
+107,Paranoid,Black Sabbath,169,2026-12-31 13:13:29
+108,Chasing Cars,Snow Patrol,268,2026-12-31 13:08:21
+109,Tennessee Whiskey,Chris Stapleton,293,2026-12-31 13:02:44
+110,Sonne,Rammstein,272,2026-12-31 12:57:31
+111,Gimme Shelter,The Rolling Stones,271,2026-12-31 12:52:20
+112,Pastorale,Liesbeth List,256,2026-12-31 12:47:26
+113,Under the Bridge,Red Hot Chili Peppers,264,2026-12-31 12:42:22
+114,"Another Brick in the Wall, Pt. 2",Pink Floyd,239,2026-12-31 12:37:48
+115,"Paint It, Black",The Rolling Stones,202,2026-12-31 12:33:55
+116,Clocks,Coldplay,308,2026-12-31 12:28:01
+117,When The Lady Smiles,Golden Earring,340,2026-12-31 12:21:31
+118,Troy,Sinéad O'Connor,391,2026-12-31 12:14:01
+119,Die With A Smile,Lady Gaga,252,2026-12-31 12:09:12
+120,I Still Haven't Found What I'm Looking For,U2,277,2026-12-31 12:03:53
+121,Dreams,Fleetwood Mac,254,2026-12-31 11:59:01
+122,Highway to Hell,AC/DC,208,2026-12-31 11:55:02
+123,Somewhere Only We Know,Keane,237,2026-12-31 11:50:29
+124,Lichtje Branden,Suzan & Freek,172,2026-12-31 11:47:11
+125,Sorry,Kensington,227,2026-12-31 11:42:50
+126,Du hast,Rammstein,234,2026-12-31 11:38:21
+127,Sympathy For The Devil,The Rolling Stones,377,2026-12-31 11:31:08
+128,Whole Lotta Rosie,AC/DC,325,2026-12-31 11:24:55
+129,I Will Always Love You,Dolly Parton,177,2026-12-31 11:21:31
+130,Chop Suey!,System Of A Down,210,2026-12-31 11:17:30
+131,Door De Wind,Miss Montreal,170,2026-12-31 11:14:14
+132,Under Pressure (feat. David Bowie),Queen,246,2026-12-31 11:09:31
+133,Forever Young,Alphaville,227,2026-12-31 11:05:11
+134,Riders on the Storm,The Doors,435,2026-12-31 10:56:51
+135,Time,Pink Floyd,423,2026-12-31 10:48:45
+136,Hey Jude,The Beatles,239,2026-12-31 10:44:11
+137,Laat Me,Ramses Shaffy,305,2026-12-31 10:38:20
+138,Losing My Religion,R.E.M.,268,2026-12-31 10:33:12
+139,9 to 5,Dolly Parton,167,2026-12-31 10:30:00
+140,Fields Of Gold,Sting,222,2026-12-31 10:25:45
+141,Silver Springs - 2004 Remaster,Fleetwood Mac,289,2026-12-31 10:20:13
+142,Angie - Remastered 2009,The Rolling Stones,272,2026-12-31 10:15:01
+143,Here Comes The Sun - Remastered 2009,The Beatles,186,2026-12-31 10:11:27
+144,Into My Arms,Nick Cave & The Bad Seeds,256,2026-12-31 10:06:33
+145,A Whiter Shade of Pale - Original Single Version,Procol Harum,249,2026-12-31 10:01:47
+146,Walk of Life,Dire Straits,252,2026-12-31 09:56:57
+147,Het Is Al Laat Toch,Racoon,209,2026-12-31 09:52:57
+148,Space Oddity - 2015 Remaster,David Bowie,318,2026-12-31 09:46:52
+149,One,U2,276,2026-12-31 09:41:35
+150,Earth Song,Michael Jackson,406,2026-12-31 09:33:48
+151,Voor Haar,Frans Halsema,172,2026-12-31 09:30:30
+152,Nothing Compares 2 U,Sinéad O'Connor,280,2026-12-31 09:25:08
+153,A Sky Full of Stars,Coldplay,268,2026-12-31 09:20:01
+154,Everywhere,Fleetwood Mac,223,2026-12-31 09:15:45
+155,Insomnia,Faithless,527,2026-12-31 09:05:39
+156,The Emptiness Machine,Linkin Park,190,2026-12-31 09:02:00
+157,Another Day in Paradise - 2016 Remaster,Phil Collins,322,2026-12-31 08:55:50
+158,Californication,Red Hot Chili Peppers,330,2026-12-31 08:49:31
+159,Fear of the Dark (Live At Rock in Rio),Iron Maiden,461,2026-12-31 08:40:42
+160,Stil In Mij,Van Dik Hout,245,2026-12-31 08:36:01
+161,House of the Rising Sun,The Animals,270,2026-12-31 08:30:50
+162,Mag ik dan bij jou - Single Version,Claudia De Breij,204,2026-12-31 08:26:57
+163,Fortunate Son,Creedence Clearwater Revival,141,2026-12-31 08:24:15
+164,Someone Like You,Adele,285,2026-12-31 08:18:47
+165,Twilight Zone,Golden Earring,478,2026-12-31 08:09:38
+166,Zoutelande (feat. Geike),BLØF,223,2026-12-31 08:05:21
+167,Fast Car,Tracy Chapman,297,2026-12-31 07:59:40
+168,Foto Van Vroeger,Rob De Nijs,279,2026-12-31 07:54:19
+169,Another 45 Miles - Live,Golden Earring,232,2026-12-31 07:49:53
+170,Total Eclipse of the Heart,Bonnie Tyler,267,2026-12-31 07:44:46
+171,The Unforgettable Fire - Remastered 2009,U2,294,2026-12-31 07:39:08
+172,Suspicious Minds,Elvis Presley,263,2026-12-31 07:34:05
+173,Linger,The Cranberries,275,2026-12-31 07:28:50
+174,Street Spirit (Fade Out),Radiohead,254,2026-12-31 07:23:58
+175,Dream On,Aerosmith,268,2026-12-31 07:18:51
+176,Multicolor,Son Mieux,209,2026-12-31 07:14:51
+177,Summer Of '69,Bryan Adams,216,2026-12-31 07:10:43
+178,The Pretender,Foo Fighters,269,2026-12-31 07:05:33
+179,Echoes,Pink Floyd,1413,2026-12-31 06:38:30
+180,WHERE IS MY HUSBAND!,RAYE,197,2026-12-31 06:34:43
+181,Beat It,Michael Jackson,258,2026-12-31 06:29:46
+182,Numb,Linkin Park,188,2026-12-31 06:26:11
+183,While My Guitar Gently Weeps - Remastered 2009,The Beatles,285,2026-12-31 06:20:43
+184,Kleine Jongen,Andre Hazes,223,2026-12-31 06:16:27
+185,Free Bird,Lynyrd Skynyrd,547,2026-12-31 06:05:58
+186,Come As You Are,Nirvana,219,2026-12-31 06:01:47
+187,Gotta Catch 'Em All (Main Theme),Nakaro,83,2026-12-31 06:00:12
+188,Fragile,Sting,236,2026-12-31 05:55:40
+189,Streets of Philadelphia,Bruce Springsteen,254,2026-12-31 05:50:48
+190,Your Song,Elton John,242,2026-12-31 05:46:10
+191,Man in the Mirror,Michael Jackson,319,2026-12-31 05:40:04
+192,Sterrenstof,De Jeugd Van Tegenwoordig,221,2026-12-31 05:35:50
+193,Ruthless Queen,Kayak,292,2026-12-31 05:30:15
+194,Kronenburg Park,Frank Boeijen Groep,244,2026-12-31 05:25:35
+195,Nights In White Satin,The Moody Blues,265,2026-12-31 05:20:30
+196,Born Slippy (Nuxx),Underworld,456,2026-12-31 05:11:46
+197,Tears in Heaven,Eric Clapton,272,2026-12-31 05:06:34
+198,Don't You (Forget About Me),Simple Minds,263,2026-12-31 05:01:32
+199,(Sittin' On) the Dock of the Bay - Mono,Otis Redding,164,2026-12-31 04:58:23
+200,Rainbow in the Sky,Paul Elstak,208,2026-12-31 04:54:24
+201,Where The Streets Have No Name,U2,275,2026-12-31 04:49:08
+202,Killer Queen,Queen,181,2026-12-31 04:45:41
+203,Wind Of Change,Scorpions,312,2026-12-31 04:39:42
+204,Oude Maasweg,The Amazing Stroopwafels,206,2026-12-31 04:35:46
+205,Niemand In De Stad,De Dijk,291,2026-12-31 04:30:11
+206,Jeanny,Falco,356,2026-12-31 04:23:22
+207,Terug In De Tijd,Yves Berendse,187,2026-12-31 04:19:47
+208,Champagne Supernova,Oasis,451,2026-12-31 04:11:09
+209,The Last Resort - 2013 Remaster,Eagles,445,2026-12-31 04:02:38
+210,Dochters,Marco Borsato,270,2026-12-31 03:57:27
+211,Everybody Wants To Rule The World,Tears For Fears,251,2026-12-31 03:52:38
+212,Thriller,Michael Jackson,359,2026-12-31 03:45:46
+213,"Bloed, Zweet En Tranen",Andre Hazes,242,2026-12-31 03:41:09
+214,Fade To Black (Remastered),Metallica,417,2026-12-31 03:33:09
+215,Wicked Game,Chris Isaak,289,2026-12-31 03:27:37
+216,Little Lies,Fleetwood Mac,218,2026-12-31 03:23:27
+217,My Immortal,Evanescence,263,2026-12-31 03:18:25
+218,Everlong,Foo Fighters,251,2026-12-31 03:13:37
+219,Goodnight Saigon,Billy Joel,426,2026-12-31 03:05:28
+220,Video Games,Lana Del Rey,282,2026-12-31 03:00:04
+221,Vienna,Billy Joel,214,2026-12-31 02:55:57
+222,Three Little Birds,Bob Marley & The Wailers,180,2026-12-31 02:52:30
+223,Bad - Remastered 2009,U2,368,2026-12-31 02:45:27
+224,Music,John Miles,353,2026-12-31 02:38:42
+225,Desperado - 2013 Remaster,Eagles,214,2026-12-31 02:34:36
+226,In the Ghetto,Elvis Presley,168,2026-12-31 02:31:23
+227,Lightning Crashes,Live,326,2026-12-31 02:25:09
+228,She Sells Sanctuary,The Cult,253,2026-12-31 02:20:19
+229,Last Christmas,Wham!,263,2026-12-31 02:15:17
+230,Tijd Verliezen,Racoon,236,2026-12-31 02:10:45
+231,Sorry - Live in Tivoli,Kyteman,150,2026-12-31 02:07:53
+232,Amsterdam,Nothing But Thieves,272,2026-12-31 02:02:40
+233,Tonight,Son Mieux,273,2026-12-31 01:57:26
+234,November,Rowwen Hèze,296,2026-12-31 01:51:46
+235,Karma Police,Radiohead,264,2026-12-31 01:46:42
+236,Kashmir - Remaster,Led Zeppelin,517,2026-12-31 01:36:48
+237,The Man with the Child in His Eyes,Kate Bush,159,2026-12-31 01:33:46
+238,Voilà,Barbara Pravi,177,2026-12-31 01:30:23
+239,Smoke On The Water - Remastered 2012,Deep Purple,341,2026-12-31 01:23:51
+240,Kayleigh,Marillion,243,2026-12-31 01:19:12
+241,Hallelujah,Leonard Cohen,280,2026-12-31 01:13:50
+242,Lay All Your Love On Me,ABBA,273,2026-12-31 01:08:37
+243,Angel Of Death,Slayer,292,2026-12-31 01:03:02
+244,Engel,Rammstein,264,2026-12-31 00:57:58
+245,She's Always a Woman,Billy Joel,201,2026-12-31 00:54:07
+246,Let It Happen,Tame Impala,468,2026-12-31 00:45:10
+247,I'm On Fire,Bruce Springsteen,159,2026-12-31 00:42:07
+248,Perfect Day,Lou Reed,227,2026-12-31 00:37:46
+249,Lopen Tot De Zon Komt,Acda en de Munnik,206,2026-12-31 00:33:50
+250,Dansen Op De Vulkaan,De Dijk,267,2026-12-31 00:28:43
+251,Whole Lotta Love - 1990 Remaster,Led Zeppelin,334,2026-12-31 00:22:19
+252,Nobody's Wife,Anouk,206,2026-12-31 00:18:23
+253,Overcome,Nothing But Thieves,215,2026-12-31 00:14:16
+254,Boulevard of Broken Dreams,Green Day,262,2026-12-31 00:09:15
+255,Dust in the Wind,Kansas,206,2026-12-31 00:05:18
+256,Ice Queen,Within Temptation,323,2026-12-30 23:59:07
+257,Leave The Light On,Beth Hart,243,2026-12-30 23:54:27
+258,My Boy,Elvis Presley,202,2026-12-30 23:50:35
+259,My Way,Frank Sinatra,277,2026-12-30 23:45:17
+260,Iedereen Is Van De Wereld,The Scene,228,2026-12-30 23:40:55
+261,Bring Me To Life,Evanescence,236,2026-12-30 23:36:24
+262,Take on Me,a-ha,225,2026-12-30 23:32:05
+263,Is Dit Nou Later,Stef Bos,216,2026-12-30 23:27:58
+264,I'm Gonna Be (500 Miles),The Proclaimers,219,2026-12-30 23:23:45
+265,Psycho,Muse,317,2026-12-30 23:17:42
+266,Golden Brown,The Stranglers,207,2026-12-30 23:13:44
+267,Papillon,Editors,324,2026-12-30 23:07:32
+268,The Boxer,Simon & Garfunkel,313,2026-12-30 23:01:32
+269,Zeg Maar Niets Meer,Andre Hazes,169,2026-12-30 22:58:19
+270,Always Remember Us This Way,Lady Gaga,210,2026-12-30 22:54:17
+271,Sara,Fleetwood Mac,382,2026-12-30 22:46:58
+272,Rolling in the Deep,Adele,228,2026-12-30 22:42:36
+273,I Would Stay,Krezip,232,2026-12-30 22:38:09
+274,Cowboys and Angels - 2010 Remastered Version,George Michael,435,2026-12-30 22:29:50
+275,Als Ze Er Niet Is,De Dijk,212,2026-12-30 22:25:47
+276,Jeremy,Pearl Jam,318,2026-12-30 22:19:41
+277,Bed Of Roses,Bon Jovi,394,2026-12-30 22:12:08
+278,Sweet Caroline,Neil Diamond,204,2026-12-30 22:08:14
+279,Everybody Hurts,R.E.M.,320,2026-12-30 22:02:06
+280,God Is a DJ,Faithless,209,2026-12-30 21:58:07
+281,Eagle - Long Version,ABBA,351,2026-12-30 21:51:24
+282,Saturday Night,Herman Brood & His Wild Romance,223,2026-12-30 21:47:08
+283,Tougher Than the Rest,Bruce Springsteen,275,2026-12-30 21:41:52
+284,Omarm,BLØF,252,2026-12-30 21:37:02
+285,Society,Eddie Vedder,236,2026-12-30 21:32:30
+286,Deurdonderen,Normaal,234,2026-12-30 21:28:02
+287,Blinding Lights,The Weeknd,200,2026-12-30 21:24:12
+288,De Peel In Brand,Rowwen Hèze,205,2026-12-30 21:20:17
+289,The Day Before You Came,ABBA,349,2026-12-30 21:13:36
+290,Vincent,Don McLean,243,2026-12-30 21:08:56
+291,My Hometown,Bruce Springsteen,278,2026-12-30 21:03:37
+292,Mother Earth,Within Temptation,331,2026-12-30 20:57:17
+293,Onderweg,Abel,190,2026-12-30 20:53:38
+294,Ace of Spades,Motörhead,168,2026-12-30 20:50:25
+295,Zeit,Rammstein,322,2026-12-30 20:44:15
+296,Man I Need,Olivia Dean,184,2026-12-30 20:40:44
+297,Proud Mary,Ike & Tina Turner,298,2026-12-30 20:35:02
+298,Love You More,Racoon,197,2026-12-30 20:31:15
+299,Hold the Line,TOTO,236,2026-12-30 20:26:45
+300,Du,Peter Maffay,298,2026-12-30 20:21:02
+301,Livin' On A Prayer,Bon Jovi,249,2026-12-30 20:16:16
+302,The Rose,Bette Midler,215,2026-12-30 20:12:09
+303,Father Figure - Remastered,George Michael,337,2026-12-30 20:05:42
+304,September,"Earth, Wind & Fire",215,2026-12-30 20:01:35
+305,Can't Help Falling in Love,Elvis Presley,186,2026-12-30 19:58:01
+306,The Logical Song,Supertramp,250,2026-12-30 19:53:14
+307,More Than a Feeling,Boston,285,2026-12-30 19:47:47
+308,505,Arctic Monkeys,254,2026-12-30 19:42:55
+309,Zeg Me Dat Het Niet Zo Is,Frank Boeijen Groep,192,2026-12-30 19:39:15
+310,Every Breath You Take,The Police,254,2026-12-30 19:34:24
+311,Smooth Criminal - 2012 Remaster,Michael Jackson,258,2026-12-30 19:29:27
+312,Haus am See,Peter Fox,215,2026-12-30 19:25:21
+313,"Ghost Love Score - Live, at Wacken, 2013",Nightwish,631,2026-12-30 19:13:16
+314,Op Fietse,Skik,290,2026-12-30 19:07:43
+315,Kan Je Me Zien,Bente,208,2026-12-30 19:03:45
+316,Chiquitita,ABBA,326,2026-12-30 18:57:30
+317,Smalltown Boy,Bronski Beat,302,2026-12-30 18:51:42
+318,Time in a Bottle,Jim Croce,149,2026-12-30 18:48:52
+319,Do I Wanna Know?,Arctic Monkeys,272,2026-12-30 18:43:39
+320,Whiskey In The Jar,Metallica,305,2026-12-30 18:37:49
+321,Paradise City,Guns N' Roses,406,2026-12-30 18:30:03
+322,Going To The Run,Golden Earring,236,2026-12-30 18:25:31
+323,Always On My Mind,Elvis Presley,219,2026-12-30 18:21:20
+324,Black Hole Sun,Soundgarden,319,2026-12-30 18:15:14
+325,Zo Stil,BLØF,240,2026-12-30 18:10:38
+326,Ren Lenny Ren,Acda en de Munnik,233,2026-12-30 18:06:10
+327,Gimme! Gimme! Gimme! (A Man After Midnight),ABBA,293,2026-12-30 18:00:34
+328,Starman - 2012 Remaster,David Bowie,254,2026-12-30 17:55:41
+329,Bat Out of Hell,Meat Loaf,591,2026-12-30 17:44:22
+330,Mijn Feyenoord,Lee Towers,253,2026-12-30 17:39:32
+331,California Dreamin',The Mamas & The Papas,160,2026-12-30 17:36:27
+332,Dancing In the Dark,Bruce Springsteen,245,2026-12-30 17:31:46
+333,Exit Music (For A Film),Radiohead,267,2026-12-30 17:26:39
+334,Supermassive Black Hole,Muse,212,2026-12-30 17:22:35
+335,Uncharted,Kensington,241,2026-12-30 17:17:57
+336,The Man Who Sold The World - Live,Nirvana,261,2026-12-30 17:12:57
+337,Run to the Hills - 2015 Remaster,Iron Maiden,234,2026-12-30 17:08:29
+338,Dansen Aan Zee,BLØF,275,2026-12-30 17:03:13
+339,Zij Gelooft In Mij,Andre Hazes,244,2026-12-30 16:58:33
+340,Yesterday - Remastered 2009,The Beatles,126,2026-12-30 16:56:08
+341,(I Can't Get No) Satisfaction - Mono,The Rolling Stones,223,2026-12-30 16:51:52
+342,Plug in Baby,Muse,218,2026-12-30 16:47:42
+343,Against All Odds (Take a Look at Me Now) - 2016 Remaster,Phil Collins,206,2026-12-30 16:43:45
+344,Skyfall,Adele,286,2026-12-30 16:38:16
+345,Une belle histoire,Michel Fugain & Le Big Bazar,195,2026-12-30 16:34:32
+346,The Unforgiven - Remastered 2021,Metallica,387,2026-12-30 16:27:07
+347,Kryptonite,3 Doors Down,234,2026-12-30 16:22:38
+348,Barcelona,Freddie Mercury,267,2026-12-30 16:17:32
+349,Testament,Boudewijn de Groot,195,2026-12-30 16:13:47
+350,No One Knows,Queens of the Stone Age,279,2026-12-30 16:08:27
+351,I Put A Spell On You,Creedence Clearwater Revival,272,2026-12-30 16:03:15
+352,Basket Case,Green Day,182,2026-12-30 15:59:46
+353,They Don't Care About Us,Michael Jackson,284,2026-12-30 15:54:20
+354,All Too Well (10 Minute Version) (Taylor's Version) (From The Vault),Taylor Swift,613,2026-12-30 15:42:35
+355,Don't Give Up,Peter Gabriel,395,2026-12-30 15:35:02
+356,Silent Lucidity,Queensrÿche,348,2026-12-30 15:28:22
+357,Still Got The Blues,Gary Moore,371,2026-12-30 15:21:16
+358,One,Mary J. Blige,260,2026-12-30 15:16:17
+359,Jesus to a Child,George Michael,411,2026-12-30 15:08:24
+360,Atemlos durch die Nacht,Helene Fischer,220,2026-12-30 15:04:12
+361,Zing-Vecht-Huil-Bid-Lach-Werk En Bewonder,Ramses Shaffy,233,2026-12-30 14:59:44
+362,Eye In The Sky,The Alan Parsons Project,285,2026-12-30 14:54:17
+363,Englishman In New York,Sting,267,2026-12-30 14:49:10
+364,Songbird - 2004 Remaster,Fleetwood Mac,201,2026-12-30 14:45:19
+365,Don't Let the Sun Go Down on Me,George Michael,347,2026-12-30 14:38:41
+366,One Day Like This,Elbow,394,2026-12-30 14:31:08
+367,Lithium,Nirvana,257,2026-12-30 14:26:13
+368,Hallelujah,Jeff Buckley,414,2026-12-30 14:18:17
+369,De Bom,Doe Maar,161,2026-12-30 14:15:12
+370,99 Luftballons,Nena,231,2026-12-30 14:10:46
+371,The Great Gig in the Sky,Pink Floyd,284,2026-12-30 14:05:19
+372,De Vlieger,Andre Hazes,220,2026-12-30 14:01:07
+373,Lose Control,Teddy Swims,211,2026-12-30 13:57:05
+374,Heart of Gold,Neil Young,187,2026-12-30 13:53:30
+375,I Was Made For Lovin' You,KISS,271,2026-12-30 13:48:18
+376,Through The Looking Glass,DI-RECT,230,2026-12-30 13:43:54
+377,Treur Niet (Ode Aan Het Leven),Diggy Dex,225,2026-12-30 13:39:36
+378,White Rabbit,Jefferson Airplane,151,2026-12-30 13:36:43
+379,Sorry,Nothing But Thieves,215,2026-12-30 13:32:36
+380,I Want to Know What Love Is,Foreigner,286,2026-12-30 13:27:08
+381,Why Tell Me Why,Anita Meyer,214,2026-12-30 13:23:02
+382,There Is a Light That Never Goes Out - 2011 Remaster,The Smiths,245,2026-12-30 13:18:21
+383,Romeo And Juliet,Dire Straits,361,2026-12-30 13:11:27
+384,Worn Down Piano,The Mark & Clark Band,488,2026-12-30 13:02:06
+385,Hurricane,Bob Dylan,513,2026-12-30 12:52:17
+386,A Horse with No Name,America,252,2026-12-30 12:47:27
+387,Dirty Diana,Michael Jackson,282,2026-12-30 12:42:03
+388,Fake Plastic Trees,Radiohead,291,2026-12-30 12:36:29
+389,Sad Man's Tongue,Volbeat,186,2026-12-30 12:32:56
+390,Baba O'Riley,The Who,300,2026-12-30 12:27:11
+391,Oerend Hard,Normaal,225,2026-12-30 12:22:53
+392,Mamma Mia,ABBA,213,2026-12-30 12:18:48
+393,The Number of the Beast - 2015 Remaster,Iron Maiden,291,2026-12-30 12:13:14
+394,Stan,Eminem,404,2026-12-30 12:05:30
+395,Paranoid Android,Radiohead,387,2026-12-30 11:58:05
+396,Tragedy,Bee Gees,303,2026-12-30 11:52:16
+397,Levels - Original Version,Avicii,339,2026-12-30 11:45:47
+398,When We Were Young,Adele,291,2026-12-30 11:40:13
+399,Sad but true,MEATALLICA,324,2026-12-30 11:34:00
+400,If I Can Dream,Elvis Presley,192,2026-12-30 11:30:19
+401,Run,Snow Patrol,355,2026-12-30 11:23:32
+402,Valerie (feat. Amy Winehouse) - Version Revisited,Mark Ronson,219,2026-12-30 11:19:20
+403,Knockin' On Heaven's Door,Guns N' Roses,336,2026-12-30 11:12:54
+404,Tears In The Morning - Remastered 2009,The Beach Boys,251,2026-12-30 11:08:05
+405,All Along the Watchtower,Jimi Hendrix,241,2026-12-30 11:03:29
+406,Even Flow,Pearl Jam,293,2026-12-30 10:57:52
+407,Hold Me Now,Golden Earring,222,2026-12-30 10:53:37
+408,She,Charles Aznavour,152,2026-12-30 10:50:42
+409,No More Tears,Ozzy Osbourne,445,2026-12-30 10:42:11
+410,Liefs Uit Londen,BLØF,239,2026-12-30 10:37:36
+411,Mama,Genesis,319,2026-12-30 10:31:30
+412,Het het nog nooit zo donker west,Ede Staal,274,2026-12-30 10:26:15
+413,So Incredible,Ilse DeLange,177,2026-12-30 10:22:52
+414,Banger Hart,Rob De Nijs,273,2026-12-30 10:17:38
+415,Make You Feel My Love,Adele,212,2026-12-30 10:13:34
+416,Messy,Lola Young,284,2026-12-30 10:08:08
+417,Estranged,Guns N' Roses,564,2026-12-30 09:57:20
+418,Bad Moon Rising,Creedence Clearwater Revival,142,2026-12-30 09:54:37
+419,Alone,Heart,219,2026-12-30 09:50:26
+420,Heaven,Bryan Adams,243,2026-12-30 09:45:46
+421,Here You Come Again,Dolly Parton,179,2026-12-30 09:42:20
+422,I'm Still Standing,Elton John,183,2026-12-30 09:38:49
+423,Verdronken Vlinder,Boudewijn de Groot,147,2026-12-30 09:36:01
+424,Take It Easy - 2013 Remaster,Eagles,212,2026-12-30 09:31:57
+425,Ain't No Sunshine,Bill Withers,126,2026-12-30 09:29:32
+426,Take Me to Church,Hozier,242,2026-12-30 09:24:55
+427,You Can't Always Get What You Want - Single Version / Mono,The Rolling Stones,292,2026-12-30 09:19:19
+428,Welterusten Mijnheer De President,Boudewijn de Groot,152,2026-12-30 09:16:24
+429,The Fate of Ophelia,Taylor Swift,226,2026-12-30 09:12:04
+430,I Feel Love,Donna Summer,355,2026-12-30 09:05:16
+431,Ne me quitte pas,Jacques Brel,229,2026-12-30 09:00:53
+432,The Whole of the Moon - 2004 Remaster,The Waterboys,303,2026-12-30 08:55:05
+433,Lullaby - 2010 Remaster,The Cure,250,2026-12-30 08:50:18
+434,Alles Geprobeerd,Het Goede Doel,388,2026-12-30 08:42:52
+435,One of These Nights - 2013 Remaster,Eagles,292,2026-12-30 08:37:17
+436,As It Was,Harry Styles,167,2026-12-30 08:34:05
+437,De Echte Vent,Racoon,235,2026-12-30 08:29:34
+438,Pride (In The Name Of Love),U2,228,2026-12-30 08:25:12
+439,Blauw,The Scene,277,2026-12-30 08:19:54
+440,Old Man,Neil Young,205,2026-12-30 08:15:59
+441,Good Vibrations,The Beach Boys,255,2026-12-30 08:11:05
+442,The Load-Out - Remastered,Jackson Browne,335,2026-12-30 08:04:40
+443,Vivo per lei,Andrea Bocelli,266,2026-12-30 07:59:35
+444,Still Loving You - 2015 - Remaster,Scorpions,389,2026-12-30 07:52:08
+445,Ik Kan Het Niet Alleen,De Dijk,239,2026-12-30 07:47:34
+446,Fairytale of New York (feat. Kirsty MacColl),The Pogues,272,2026-12-30 07:42:21
+447,The End,The Doors,703,2026-12-30 07:28:53
+448,Graceland,Paul Simon,291,2026-12-30 07:23:18
+449,We Will Rock You,Queen,121,2026-12-30 07:20:59
+450,Freak On a Leash,Korn,256,2026-12-30 07:16:05
+451,Formidable,Stromae,214,2026-12-30 07:11:59
+452,Would? (2022 Remaster),Alice In Chains,207,2026-12-30 07:08:02
+453,Poison,Alice Cooper,270,2026-12-30 07:02:52
+454,Wake Me Up,Avicii,247,2026-12-30 06:58:08
+455,Friday I'm In Love,The Cure,215,2026-12-30 06:54:00
+456,Als Het Avond Is,Suzan & Freek,206,2026-12-30 06:50:04
+457,Solsbury Hill,Peter Gabriel,261,2026-12-30 06:45:04
+458,"Lover, You Should've Come Over",Jeff Buckley,404,2026-12-30 06:37:19
+459,It's All Coming Back to Me Now,Céline Dion,457,2026-12-30 06:28:34
+460,Kom Terug,Spinvis,231,2026-12-30 06:24:09
+461,Ring of Fire,Johnny Cash,156,2026-12-30 06:21:10
+462,American Pie,Don McLean,517,2026-12-30 06:11:16
+463,bad guy,Billie Eilish,194,2026-12-30 06:07:33
+464,Respect,Aretha Franklin,148,2026-12-30 06:04:44
+465,Scar Tissue,Red Hot Chili Peppers,216,2026-12-30 06:00:36
+466,A Different Corner,George Michael,244,2026-12-30 05:55:56
+467,Sinds 1 Dag Of 2 (32 Jaar),Doe Maar,201,2026-12-30 05:52:05
+468,Thank You For The Music,ABBA,229,2026-12-30 05:47:42
+469,Let Down,Radiohead,300,2026-12-30 05:41:57
+470,Set Fire to the Rain,Adele,243,2026-12-30 05:37:18
+471,Rood,Marco Borsato,319,2026-12-30 05:31:12
+472,Beautiful Day,U2,248,2026-12-30 05:26:26
+473,Rhiannon,Fleetwood Mac,253,2026-12-30 05:21:36
+474,Demons,Imagine Dragons,175,2026-12-30 05:18:14
+475,Perfect,Ed Sheeran,263,2026-12-30 05:13:12
+476,"Take Me Home, Country Roads",John Denver,198,2026-12-30 05:09:25
+477,Money,Pink Floyd,380,2026-12-30 05:02:08
+478,Annie's Song,John Denver,181,2026-12-30 04:58:40
+479,Brother,DI-RECT,384,2026-12-30 04:51:20
+480,I'm Not In Love,10cc,367,2026-12-30 04:44:18
+481,Just A Little Bit Of Peace In My Heart,Golden Earring,320,2026-12-30 04:38:11
+482,Paradise,Coldplay,279,2026-12-30 04:32:51
+483,Thinking of a Place,The War On Drugs,671,2026-12-30 04:20:00
+484,One More Light,Linkin Park,255,2026-12-30 04:15:07
+485,Born to Run,Bruce Springsteen,270,2026-12-30 04:09:57
+486,In The Modern World,Fontaines D.C.,267,2026-12-30 04:04:50
+487,Little Lion Man,Mumford & Sons,247,2026-12-30 04:00:07
+488,Vienna,Ultravox,294,2026-12-30 03:54:29
+489,The Less I Know The Better,Tame Impala,216,2026-12-30 03:50:20
+490,Harder Dan Ik Hebben Kan,BLØF,254,2026-12-30 03:45:28
+491,Where Did You Sleep Last Night - Live,Nirvana,306,2026-12-30 03:39:37
+492,Sweet Dreams (Are Made of This),Eurythmics,293,2026-12-30 03:34:01
+493,Goud,Suzan & Freek,203,2026-12-30 03:30:07
+494,Het Werd Zomer,Rob De Nijs,248,2026-12-30 03:25:23
+495,La Grange,ZZ Top,282,2026-12-30 03:19:59
+496,Stop Loving You,TOTO,269,2026-12-30 03:14:50
+497,High Hopes,Pink Floyd,511,2026-12-30 03:05:03
+498,Breaking the Habit,Linkin Park,196,2026-12-30 03:01:18
+499,"Window Of My Eyes - From ""The American"" Soundtrack",Cuby & The Blizzards,206,2026-12-30 02:57:20
+500,La bohème,Charles Aznavour,245,2026-12-30 02:52:39
+501,I Will Follow - Live,U2,226,2026-12-30 02:48:19
+502,Psycho Killer,Talking Heads,261,2026-12-30 02:43:20
+503,'k Heb Je Lief,Paul de Leeuw,286,2026-12-30 02:37:51
+504,A Day In The Life - Remastered 2009,The Beatles,337,2026-12-30 02:31:24
+505,Me and Bobby McGee,Janis Joplin,271,2026-12-30 02:26:12
+506,Life on Mars? - 2015 Remaster,David Bowie,236,2026-12-30 02:21:41
+507,Groot Hart,De Dijk,196,2026-12-30 02:17:55
+508,Ordinary World,Duran Duran,340,2026-12-30 02:11:24
+509,Seventeen Going Under,Sam Fender,302,2026-12-30 02:05:37
+510,Strong,London Grammar,275,2026-12-30 02:00:21
+511,No Surprises,Radiohead,229,2026-12-30 01:55:57
+512,Narcotic - Radio Edit - Remastered 2026,Liquido,236,2026-12-30 01:51:26
+513,Porcelain,Moby,241,2026-12-30 01:46:49
+514,Starlight,Muse,240,2026-12-30 01:42:13
+515,Blue Monday,New Order,449,2026-12-30 01:33:37
+516,BIRDS OF A FEATHER,Billie Eilish,210,2026-12-30 01:29:35
+517,Faith - Remastered,George Michael,193,2026-12-30 01:25:53
+518,Feel Good Inc.,Gorillaz,223,2026-12-30 01:21:37
+519,Cloudbusting,Kate Bush,310,2026-12-30 01:15:41
+520,Welcome To The Jungle,Guns N' Roses,273,2026-12-30 01:10:27
+521,Teardrop,Massive Attack,331,2026-12-30 01:04:07
+522,Human Nature,Michael Jackson,246,2026-12-30 00:59:24
+523,Back In Black,AC/DC,256,2026-12-30 00:54:30
+524,Year of the Cat,Al Stewart,395,2026-12-30 00:46:57
+525,We Are the Champions,Queen,179,2026-12-30 00:43:31
+526,I Am...I Said,Neil Diamond,215,2026-12-30 00:39:24
+527,Roxanne,The Police,192,2026-12-30 00:35:43
+528,Seven Nation Army,The White Stripes,232,2026-12-30 00:31:17
+529,Driving Home for Christmas,Chris Rea,240,2026-12-30 00:26:41
+530,Welcome to the Black Parade,My Chemical Romance,311,2026-12-30 00:20:43
+531,Stayin Alive,Bee Gees,285,2026-12-30 00:15:15
+532,Both Sides Now,Joni Mitchell,274,2026-12-30 00:10:01
+533,Holiday In Spain,Counting Crows,233,2026-12-30 00:05:34
+534,12 to 12,sombr,243,2026-12-30 00:00:55
+535,Dog Days Are Over,Florence + The Machine,252,2026-12-29 23:56:05
+536,Someone You Loved,Lewis Capaldi,182,2026-12-29 23:52:36
+537,Geef Mij Je Angst,Andre Hazes,259,2026-12-29 23:47:38
+538,Wake Me up When September Ends,Green Day,286,2026-12-29 23:42:10
+539,Wasted Years (2015 Remaster),Iron Maiden,310,2026-12-29 23:36:14
+540,Major Tom (...völlig losgelöst),Peter Schilling,300,2026-12-29 23:30:30
+541,Diamonds,The Boxer Rebellion,246,2026-12-29 23:25:48
+542,"Rocket Man (I Think It's Going To Be A Long, Long Time)",Elton John,282,2026-12-29 23:20:25
+543,I'd Do Anything For Love (But I Won't Do That),Meat Loaf,721,2026-12-29 23:06:36
+544,Redemption Song,Bob Marley & The Wailers,228,2026-12-29 23:02:14
+545,Never Tear Us Apart,INXS,185,2026-12-29 22:58:42
+546,Happy New Year,ABBA,264,2026-12-29 22:53:39
+547,Who'll Stop The Rain,Creedence Clearwater Revival,147,2026-12-29 22:50:50
+548,Gangsta's Paradise,Coolio,241,2026-12-29 22:46:13
+549,Belgie ... (Is Er Leven Op Pluto ...),Het Goede Doel,361,2026-12-29 22:39:19
+550,Joan Of Arc (Maid Of Orleans),Orchestral Manoeuvres In The Dark,252,2026-12-29 22:34:29
+551,All In Vain,DI-RECT,247,2026-12-29 22:29:46
+552,Eleanor Rigby,The Beatles,125,2026-12-29 22:27:22
+553,"Trapped - Live at Meadowlands Arena, E. Rutherford, NJ - August 1984",Bruce Springsteen,308,2026-12-29 22:21:28
+554,Toen Ik Je Zag,Hero,202,2026-12-29 22:17:36
+555,The Best,Tina Turner,330,2026-12-29 22:11:17
+556,Smokers Outside The Hospital Doors,Editors,298,2026-12-29 22:05:35
+557,The Trooper (2015 Remaster),Iron Maiden,253,2026-12-29 22:00:44
+558,Grijs,Jaap Reesema,181,2026-12-29 21:57:16
+559,Wrong,Novastar,214,2026-12-29 21:53:10
+560,Under The Pressure,The War On Drugs,532,2026-12-29 21:42:58
+561,Kiss from a Rose,Seal,288,2026-12-29 21:37:27
+562,Don't Dream It's Over,Crowded House,238,2026-12-29 21:32:53
+563,Stick Season,Noah Kahan,182,2026-12-29 21:29:24
+564,Time To Give,White Lies,455,2026-12-29 21:20:42
+565,Take Me Out,Franz Ferdinand,237,2026-12-29 21:16:09
+566,"No Woman, No Cry - Live At The Lyceum, London/1975",Bob Marley & The Wailers,428,2026-12-29 21:07:57
+567,Ik Wil Dansen,Froukje,195,2026-12-29 21:04:14
+568,Smoorverliefd,Doe Maar,198,2026-12-29 21:00:27
+569,Baker Street,Gerry Rafferty,366,2026-12-29 20:53:27
+570,You'll Be In My Heart,Phil Collins,257,2026-12-29 20:48:32
+571,Ordinary,Alex Warren,187,2026-12-29 20:44:57
+572,De Kapitein Deel II,Acda en de Munnik,181,2026-12-29 20:41:29
+573,Down Under,Men At Work,222,2026-12-29 20:37:13
+574,Holding Back The Years,Simply Red,252,2026-12-29 20:32:24
+575,The Power Of Love,Frankie Goes To Hollywood,333,2026-12-29 20:26:02
+576,Ironic,Alanis Morissette,229,2026-12-29 20:21:39
+577,Make it a Memory,Krezip,211,2026-12-29 20:17:36
+578,Easy Lover,Philip Bailey,305,2026-12-29 20:11:46
+579,Hello,Adele,296,2026-12-29 20:06:07
+580,Waterloo,ABBA,169,2026-12-29 20:02:53
+581,Long Blond Animal,Golden Earring,217,2026-12-29 19:58:44
+582,De Vondeling Van Ameland,Boudewijn de Groot,306,2026-12-29 19:52:52
+583,Nightswimming,R.E.M.,258,2026-12-29 19:47:56
+584,Love Will Tear Us Apart,Joy Division,207,2026-12-29 19:43:58
+585,Woman In Chains,Tears For Fears,391,2026-12-29 19:36:29
+586,Niemand,Suzan & Freek,230,2026-12-29 19:32:05
+587,Sex on Fire,Kings of Leon,203,2026-12-29 19:28:11
+588,Boys Don't Cry,The Cure,157,2026-12-29 19:25:11
+589,Choosin' Texas,Ella Langley,232,2026-12-29 19:20:44
+590,Colors,Black Pumas,247,2026-12-29 19:16:01
+591,L’enfer,Stromae,190,2026-12-29 19:12:23
+592,Hoe hou ik dit vast,Bente,219,2026-12-29 19:08:11
+593,Unfinished Sympathy - 2012 Mix/Master,Massive Attack,308,2026-12-29 19:02:17
+594,Chan Chan,Buena Vista Social Club,259,2026-12-29 18:57:20
+595,So Easy (To Fall In Love),Olivia Dean,169,2026-12-29 18:54:06
+596,Atlas,Pommelien Thijs,180,2026-12-29 18:50:39
+597,Something - Remastered 2009,The Beatles,182,2026-12-29 18:47:09
+598,Tusk,Fleetwood Mac,210,2026-12-29 18:43:08
+599,Don't Stop,Fleetwood Mac,191,2026-12-29 18:39:29
+600,Rockin' in the Free World,Neil Young,282,2026-12-29 18:34:05
+601,Rosanna,TOTO,331,2026-12-29 18:27:45
+602,Lea,The Cats,222,2026-12-29 18:23:30
+603,Somebody That I Used to Know,Gotye,246,2026-12-29 18:18:47
+604,Waterdicht,Hannah Mae,172,2026-12-29 18:15:30
+605,Vivre/Laat me - Live,Liesbeth List & Ramses Shaffy,273,2026-12-29 18:10:17
+606,"Aan De Kust - Live From The Nighttrain, Netherlands / 1998",BLØF,230,2026-12-29 18:05:52
+607,Born in the U.S.A.,Bruce Springsteen,280,2026-12-29 18:00:31
+608,Snow (Hey Oh),Red Hot Chili Peppers,335,2026-12-29 17:54:06
+609,American Idiot,Green Day,176,2026-12-29 17:50:43
+610,Private Dancer - 2015 Remaster,Tina Turner,434,2026-12-29 17:42:24
+611,How Deep Is Your Love,Bee Gees,245,2026-12-29 17:37:43
+612,Beautiful Things,Benson Boone,180,2026-12-29 17:34:15
+613,Wild Horses,The Rolling Stones,343,2026-12-29 17:27:42
+614,Jigsaw Falling Into Place,Radiohead,249,2026-12-29 17:22:56
+615,This Is The Life,Amy Macdonald,184,2026-12-29 17:19:24
+616,Alive And Kicking,Simple Minds,289,2026-12-29 17:13:51
+617,The Cave,Mumford & Sons,218,2026-12-29 17:09:41
+618,Slippery People - Live,Talking Heads,241,2026-12-29 17:05:04
+619,Layla - Acoustic Live,Eric Clapton,289,2026-12-29 16:59:32
+620,You Shook Me All Night Long,AC/DC,210,2026-12-29 16:55:30
+621,Geef Mij Je Angst,Guus Meeuwis,224,2026-12-29 16:51:13
+622,A Kind of Magic,Queen,264,2026-12-29 16:46:09
+623,Changes,2Pac,269,2026-12-29 16:41:00
+624,Conquest of Paradise,Vangelis,278,2026-12-29 16:35:41
+625,Radio Ga Ga,Queen,349,2026-12-29 16:29:00
+626,Superstition,Stevie Wonder,266,2026-12-29 16:23:54
+627,Crazy Train,Ozzy Osbourne,293,2026-12-29 16:18:17
+628,I Want To Break Free,Queen,223,2026-12-29 16:14:01
+629,Layla,Derek & The Dominos,424,2026-12-29 16:05:54
+630,Bad - 2012 Remaster,Michael Jackson,247,2026-12-29 16:01:10
+631,Mag Het Licht Uit,De Dijk,259,2026-12-29 15:56:12
+632,Gaia,Valensia,331,2026-12-29 15:49:51
+633,Faint,Linkin Park,162,2026-12-29 15:46:45
+634,Hee Joh Jip,Racoon,180,2026-12-29 15:43:18
+635,I Will Wait,Mumford & Sons,277,2026-12-29 15:38:00
+636,New Year's Day,U2,257,2026-12-29 15:33:05
+637,She,Elvis Costello,188,2026-12-29 15:29:29
+638,The Boys Of Summer,Don Henley,288,2026-12-29 15:23:58
+639,Ik Zing (feat. Snelle),Zoë Livay,174,2026-12-29 15:20:38
+640,vampire,Olivia Rodrigo,220,2026-12-29 15:16:25
+641,Albatross - 2018 Master,Fleetwood Mac,191,2026-12-29 15:12:46
+642,(Don't Fear) The Reaper,Blue Öyster Cult,308,2026-12-29 15:06:52
+643,Message In A Bottle,The Police,290,2026-12-29 15:01:18
+644,Fields Of Gold (Songbird),Eva Cassidy,282,2026-12-29 14:55:54
+645,Slapeloze Nachten,The Opposites,229,2026-12-29 14:51:31
+646,"What Was I Made For? [From The Motion Picture ""Barbie""]",Billie Eilish,222,2026-12-29 14:47:16
+647,Hey Brother,Avicii,255,2026-12-29 14:42:22
+648,Empire State Of Mind,JAŸ-Z,277,2026-12-29 14:37:04
+649,Noodgeval,Goldband,214,2026-12-29 14:32:58
+650,Unwritten,Natasha Bedingfield,259,2026-12-29 14:28:00
+651,Hometown Glory,Adele,219,2026-12-29 14:23:48
+652,Gold,Spandau Ballet,231,2026-12-29 14:19:23
+653,Hier Kom Ik Weg,Daniël Lohues,208,2026-12-29 14:15:23
+654,Dreams,The Cranberries,255,2026-12-29 14:10:30
+655,Good Riddance (Time of Your Life),Green Day,153,2026-12-29 14:07:34
+656,Immigrant Song - Remaster,Led Zeppelin,146,2026-12-29 14:04:46
+657,Fantasy,"Earth, Wind & Fire",278,2026-12-29 13:59:27
+658,Die On This Hill,SIENNA SPIRO,217,2026-12-29 13:55:17
+659,Drops of Jupiter (Tell Me),Train,260,2026-12-29 13:50:19
+660,Somewhere I Belong,Linkin Park,214,2026-12-29 13:46:13
+661,Witch Doctor,De Staat,207,2026-12-29 13:42:15
+662,Limburg - Live,Rowwen Hèze,403,2026-12-29 13:34:32
+663,Harvest Moon,Neil Young,303,2026-12-29 13:28:43
+664,China Girl - 2018 Remaster,David Bowie,334,2026-12-29 13:22:20
+665,Us and Them,Pink Floyd,473,2026-12-29 13:13:17
+666,These Are The Days Of Our Lives,Queen,255,2026-12-29 13:08:24
+667,Tribute,Tenacious D,248,2026-12-29 13:03:39
+668,The Final Countdown,Europe,310,2026-12-29 12:57:42
+669,Smooth Operator,Sade,299,2026-12-29 12:51:59
+670,Firth of Fifth - 2007 Stereo Mix,Genesis,571,2026-12-29 12:41:03
+671,Hald Mich 'S Vas,Neet oét Lottum,251,2026-12-29 12:36:15
+672,When Doves Cry,Prince,354,2026-12-29 12:29:28
+673,The Long And Winding Road - Remastered 2009,The Beatles,218,2026-12-29 12:25:17
+674,Shape Of My Heart,Sting,279,2026-12-29 12:19:57
+675,Halt mich,Herbert Grönemeyer,207,2026-12-29 12:15:58
+676,Otherside,Red Hot Chili Peppers,255,2026-12-29 12:11:05
+677,Strange Machines,The Gathering,365,2026-12-29 12:04:06
+678,Halo of Flies,Alice Cooper,502,2026-12-29 11:54:29
+679,Badlands,Bruce Springsteen,243,2026-12-29 11:49:49
+680,The Man Who Can't Be Moved,The Script,241,2026-12-29 11:45:12
+681,De Overkant,Suzan & Freek,168,2026-12-29 11:41:59
+682,"Folsom Prison Blues - Live at Folsom State Prison, Folsom, CA - January 1968",Johnny Cash,162,2026-12-29 11:38:53
+683,Arriving Somewhere But Not Here,Porcupine Tree,722,2026-12-29 11:25:03
+684,Numb / Encore,JAŸ-Z,205,2026-12-29 11:21:07
+685,Rehab,Amy Winehouse,214,2026-12-29 11:17:01
+686,"Knowing Me, Knowing You",ABBA,242,2026-12-29 11:12:23
+687,Stressed Out,Twenty One Pilots,202,2026-12-29 11:08:31
+688,Brown Eyed Girl,Van Morrison,187,2026-12-29 11:04:57
+689,Zij Maakt Het Verschil,De Poema's,280,2026-12-29 10:59:35
+690,Radioactive,Imagine Dragons,187,2026-12-29 10:56:00
+691,With A Little Help From My Friends,Joe Cocker,312,2026-12-29 10:50:01
+692,Tunnel of Love,Dire Strats,617,2026-12-29 10:38:12
+693,"Once Upon a Time in the West (From ""Once Upon a Time in the West"")",Ennio Morricone,191,2026-12-29 10:34:32
+694,drivers license,Olivia Rodrigo,242,2026-12-29 10:29:54
+695,De Waarheid,Marco Borsato,312,2026-12-29 10:23:56
+696,Does Your Mother Know,ABBA,193,2026-12-29 10:20:13
+697,Like a Prayer,Madonna,341,2026-12-29 10:13:42
+698,Iron Man (2012 Remaster),Black Sabbath,354,2026-12-29 10:06:55
+699,L.A. Woman,The Doors,471,2026-12-29 09:57:54
+700,You'll Never Walk Alone,Gerry & The Pacemakers,160,2026-12-29 09:54:51
+701,On Every Street,Dire Straits,302,2026-12-29 09:49:04
+702,Engelbewaarder,Marco Schuitmaker,197,2026-12-29 09:45:18
+703,Hoogtevrees,Bente,216,2026-12-29 09:41:10
+704,What About Us,P!nk,270,2026-12-29 09:36:01
+705,Like The Way I Do - Live 1995,Melissa Etheridge,386,2026-12-29 09:28:37
+706,Zonder Jou,Paul de Leeuw,238,2026-12-29 09:24:04
+707,Self Esteem,The Offspring,258,2026-12-29 09:19:07
+708,Crazy Little Thing Called Love,Queen,168,2026-12-29 09:15:54
+709,Michel,Anouk,249,2026-12-29 09:11:08
+710,Als Het Vuur Gedoofd Is,Acda en de Munnik,234,2026-12-29 09:06:39
+711,Overcome,Live,256,2026-12-29 09:01:45
+712,State of Independence,Donna Summer,351,2026-12-29 08:55:01
+713,"Non, je ne regrette rien",Édith Piaf,142,2026-12-29 08:52:17
+714,How My Heart Was Won,DI-RECT,220,2026-12-29 08:48:05
+715,Lady Writer,Dire Straits,225,2026-12-29 08:43:47
+716,I Will Always Love You,Whitney Houston,271,2026-12-29 08:38:36
+717,I Walk the Line,Johnny Cash,177,2026-12-29 08:35:13
+718,Wonderful Days,Charly Lownoise,332,2026-12-29 08:28:52
+719,Margherita,Marco Borsato,250,2026-12-29 08:24:04
+720,Always,Bon Jovi,353,2026-12-29 08:17:19
+721,Hocus Pocus,Focus,403,2026-12-29 08:09:36
+722,Papaoutai,Stromae,232,2026-12-29 08:05:09
+723,De Verzoening,Frank Boeijen Groep,302,2026-12-29 07:59:22
+724,Norwegian Wood (This Bird Has Flown) - Remastered 2009,The Beatles,125,2026-12-29 07:56:59
+725,In My Life - Remastered 2009,The Beatles,146,2026-12-29 07:54:11
+726,Slow Dancing in a Burning Room,John Mayer,242,2026-12-29 07:49:33
+727,Wonderful Tonight,Eric Clapton,225,2026-12-29 07:45:14
+728,Your Latest Trick - Remastered 1996,Dire Straits,390,2026-12-29 07:37:47
+729,Thunder Road,Bruce Springsteen,289,2026-12-29 07:32:14
+730,Hey You,Pink Floyd,280,2026-12-29 07:26:53
+731,Song 2,Blur,122,2026-12-29 07:24:33
+732,Una Mattina,Ludovico Einaudi,204,2026-12-29 07:20:39
+733,Suzanne,Leonard Cohen,230,2026-12-29 07:16:14
+734,Boevenpad,Bankzitters,118,2026-12-29 07:13:59
+735,Believer,Imagine Dragons,204,2026-12-29 07:10:04
+736,Uptown Funk (feat. Bruno Mars),Mark Ronson,270,2026-12-29 07:04:54
+737,Mutter,Rammstein,269,2026-12-29 06:59:46
+738,Ik Leef Niet Meer Voor Jou,Marco Borsato,217,2026-12-29 06:55:37
+739,Hysteria,Muse,227,2026-12-29 06:51:16
+740,What's Going On,Marvin Gaye,233,2026-12-29 06:46:48
+741,Penny Lane,The Beatles,182,2026-12-29 06:43:19
+742,Hells Bells,AC/DC,313,2026-12-29 06:37:20
+743,De Bestemming,Marco Borsato,266,2026-12-29 06:32:14
+744,A Gentleman's Excuse Me,Fish,259,2026-12-29 06:27:16
+745,In Nije Dei,De Kast,294,2026-12-29 06:21:38
+746,You Oughta Know,Alanis Morissette,249,2026-12-29 06:16:52
+747,Élan,Nightwish,287,2026-12-29 06:11:22
+748,Nikita,Elton John,343,2026-12-29 06:04:48
+749,Feel,Robbie Williams,264,2026-12-29 05:59:45
+750,Can't Stop,Red Hot Chili Peppers,269,2026-12-29 05:54:36
+751,Whatever You Want,Status Quo,244,2026-12-29 05:49:56
+752,Ode To My Family,The Cranberries,270,2026-12-29 05:44:45
+753,One Way Wind,The Cats,221,2026-12-29 05:40:31
+754,Little Black Submarines,The Black Keys,251,2026-12-29 05:35:43
+755,Leaving on a Jet Plane,John Denver,217,2026-12-29 05:31:33
+756,Freedom! '90,George Michael,400,2026-12-29 05:23:54
+757,It's My Life,Bon Jovi,224,2026-12-29 05:19:36
+758,Come Together - Remastered 2009,The Beatles,260,2026-12-29 05:14:37
+759,"I Don't Want to Miss a Thing - From ""Armageddon"" Soundtrack",Aerosmith,299,2026-12-29 05:08:54
+760,MacArthur Park - Single Version,Donna Summer,235,2026-12-29 05:04:24
+761,Without Me,Eminem,290,2026-12-29 04:58:50
+762,Can I Play with Madness (2015 Remaster),Iron Maiden,211,2026-12-29 04:54:48
+763,Tranen Gelachen,Guus Meeuwis,203,2026-12-29 04:50:55
+764,The Fool On The Hill,The Beatles,210,2026-12-29 04:46:54
+765,My Blood,DI-RECT,222,2026-12-29 04:42:39
+766,Such a Shame,Talk Talk,258,2026-12-29 04:37:43
+767,Where Is My Mind?,Pixies,229,2026-12-29 04:33:20
+768,Der Weg,Herbert Grönemeyer,259,2026-12-29 04:28:22
+769,Waterfront - Remastered 2002,Simple Minds,290,2026-12-29 04:22:49
+770,How You Remind Me,Nickelback,224,2026-12-29 04:18:31
+771,Tubular Bells - Pt. I,Mike Oldfield,1561,2026-12-29 03:48:38
+772,Where the Wild Roses Grow - 2011 Remaster,Nick Cave & The Bad Seeds,237,2026-12-29 03:44:05
+773,Easy On Me,Adele,225,2026-12-29 03:39:47
+774,Learn to Fly,Foo Fighters,235,2026-12-29 03:35:17
+775,Dat heb jij gedaan,MEAU,211,2026-12-29 03:31:14
+776,Through the Barricades,Spandau Ballet,358,2026-12-29 03:24:23
+777,Orinoco Flow (Sail Away) - Single Version,Enya,226,2026-12-29 03:20:04
+778,You Are,Dolly Parton,319,2026-12-29 03:13:57
+779,Titanium (feat. Sia),David Guetta,245,2026-12-29 03:09:16
+780,Come On Eileen,Dexys Midnight Runners,287,2026-12-29 03:03:46
+781,Russians,Sting,238,2026-12-29 02:59:12
+782,The Door,Teddy Swims,213,2026-12-29 02:55:08
+783,Nao 't Zuuje,Lex Uiting,213,2026-12-29 02:51:04
+784,1999,Prince,379,2026-12-29 02:43:48
+785,Storm And Thunder,Earth & Fire,386,2026-12-29 02:36:25
+786,Glory Box,Portishead,309,2026-12-29 02:30:30
+787,One Of Us,ABBA,237,2026-12-29 02:25:58
+788,I Want It All,Queen,281,2026-12-29 02:20:35
+789,Iederene Hef Een Reden,Bökkers,185,2026-12-29 02:17:02
+790,Children,Robert Miles,243,2026-12-29 02:12:22
+791,Easy Livin',Uriah Heep,155,2026-12-29 02:09:24
+792,What's Up?,4 Non Blondes,296,2026-12-29 02:03:45
+793,One Step Closer,Linkin Park,157,2026-12-29 02:00:44
+794,Don't Cry (Original),Guns N' Roses,284,2026-12-29 01:55:18
+795,Duality,Slipknot,253,2026-12-29 01:50:28
+796,Flowers,Miley Cyrus,201,2026-12-29 01:46:37
+797,Lavender,Marillion,224,2026-12-29 01:42:20
+798,Winter - 2015 Remaster,Tori Amos,342,2026-12-29 01:35:47
+799,De Neus Umhoeg,Rowwen Hèze,215,2026-12-29 01:31:40
+800,Dreadlock Holiday,10cc,268,2026-12-29 01:26:32
+801,Chasing Pavements,Adele,211,2026-12-29 01:22:31
+802,You're so Vain,Carly Simon,258,2026-12-29 01:17:34
+803,Firestarter,The Prodigy,280,2026-12-29 01:12:12
+804,Een Beetje Verliefd,Andre Hazes,254,2026-12-29 01:07:20
+805,New Gold Dream (81/82/83/84) - Remastered 2002,Simple Minds,339,2026-12-29 01:00:50
+806,Wild Is the Wind - 2016 Remaster,David Bowie,366,2026-12-29 00:53:49
+807,Weak,Skunk Anansie,212,2026-12-29 00:49:46
+808,Someone Somewhere (In Summertime),Simple Minds,278,2026-12-29 00:44:27
+809,Liefde Van Later,Herman van Veen,252,2026-12-29 00:39:37
+810,Clint Eastwood,Gorillaz,341,2026-12-29 00:33:06
+811,Heal the World,Michael Jackson,384,2026-12-29 00:25:44
+812,Just Like Heaven,The Cure,213,2026-12-29 00:21:39
+813,Samba Pa Ti,Santana,290,2026-12-29 00:16:06
+814,Give A Little Bit,Supertramp,249,2026-12-29 00:11:20
+815,Fernando,ABBA,253,2026-12-29 00:06:29
+816,Land of Confusion,Genesis,286,2026-12-29 00:01:01
+817,Live Forever,Oasis,277,2026-12-28 23:55:42
+818,Tonight (With David Bowie) - Live,Tina Turner,255,2026-12-28 23:50:49
+819,Dracula,Tame Impala,205,2026-12-28 23:46:54
+820,(You Make Me Feel Like) A Natural Woman,Aretha Franklin,165,2026-12-28 23:43:44
+821,Morgen Wordt Fantastisch,Acda en de Munnik,159,2026-12-28 23:40:41
+822,Zwart Wit,Frank Boeijen Groep,186,2026-12-28 23:37:08
+823,Have A Little Faith,Son Mieux,179,2026-12-28 23:33:43
+824,You're My Best Friend,Queen,172,2026-12-28 23:30:24
+825,Pink Pony Club,Chappell Roan,258,2026-12-28 23:25:28
+826,What It Is,Mark Knopfler,297,2026-12-28 23:19:47
+827,Burning Love,Elvis Presley,172,2026-12-28 23:16:30
+828,Leningrad,Billy Joel,247,2026-12-28 23:11:47
+829,Jump,Van Halen,240,2026-12-28 23:07:12
+830,All of Me,John Legend,270,2026-12-28 23:02:02
+831,Like a Hurricane,Neil Young,501,2026-12-28 22:52:27
+832,River Deep - Mountain High,Ike & Tina Turner,215,2026-12-28 22:48:20
+833,Sovereign Light Café,Keane,219,2026-12-28 22:44:09
+834,Jimmy - Originele Studio Versie,Boudewijn de Groot,237,2026-12-28 22:39:37
+835,What I've Done,Linkin Park,205,2026-12-28 22:35:41
+836,Sign 'O' the Times,Prince,303,2026-12-28 22:29:53
+837,Nothing Rhymed,Gilbert O'Sullivan,207,2026-12-28 22:25:55
+838,Auto Vliegtuug,Rowwen Hèze,238,2026-12-28 22:21:21
+839,Sound and Vision - 2017 Remaster,David Bowie,184,2026-12-28 22:17:49
+840,Patience,Guns N' Roses,355,2026-12-28 22:11:01
+841,The Weight,The Band,349,2026-12-28 22:04:21
+842,Niet Of Nooit Geweest,Acda en de Munnik,242,2026-12-28 21:59:42
+843,Let There Be Rock,AC/DC,367,2026-12-28 21:52:40
+844,One Step Beyond,Madness,141,2026-12-28 21:49:58
+845,Zelfs Je Naam Is Mooi,Henk Westbroek,270,2026-12-28 21:44:48
+846,Circle of Life,Elton John,292,2026-12-28 21:39:12
+847,undressed,sombr,182,2026-12-28 21:35:43
+848,Goodbye Yellow Brick Road - Remastered 2014,Elton John,193,2026-12-28 21:32:01
+849,Barracuda,Heart,261,2026-12-28 21:27:01
+850,Run To You,Bryan Adams,233,2026-12-28 21:22:33
+851,Only Time,Enya,219,2026-12-28 21:18:22
+852,Uninvited,Alanis Morissette,276,2026-12-28 21:13:05
+853,Memories,Maroon 5,189,2026-12-28 21:09:27
+854,Bigmouth Strikes Again - 2011 Remaster,The Smiths,193,2026-12-28 21:05:45
+855,Just Give Me a Reason (feat. Nate Ruess),P!nk,243,2026-12-28 21:01:06
+856,I Say a Little Prayer,Aretha Franklin,217,2026-12-28 20:56:57
+857,Ben - Single Version,Michael Jackson,165,2026-12-28 20:53:47
+858,Be My Number Two,Joe Jackson,260,2026-12-28 20:48:49
+859,Save a Prayer - 2009 Remaster,Duran Duran,333,2026-12-28 20:42:26
+860,Time To Say Goodbye,Sarah Brightman,246,2026-12-28 20:37:43
+861,Onderuit,De Dijk,313,2026-12-28 20:31:44
+862,(Everything I Do) I Do It For You,Bryan Adams,394,2026-12-28 20:24:11
+863,Hou Vol Hou Vast,BLØF,295,2026-12-28 20:18:32
+864,Unintended,Muse,237,2026-12-28 20:14:00
+865,In the Dutch Mountains,Nits,206,2026-12-28 20:10:03
+866,Don't Speak,No Doubt,264,2026-12-28 20:05:00
+867,She's Not There,Santana,244,2026-12-28 20:00:20
+868,Musica è,Eros Ramazzotti,663,2026-12-28 19:47:38
+869,Malle Babbe,Rob De Nijs,253,2026-12-28 19:42:47
+870,In Your Arms,Chef'Special,215,2026-12-28 19:38:40
+871,Sweet Goodbyes,Krezip,193,2026-12-28 19:34:58
+872,Don't Stop 'Til You Get Enough,Michael Jackson,364,2026-12-28 19:28:00
+873,Story of My Life,One Direction,245,2026-12-28 19:23:18
+874,Disarm - 2011 Remaster,The Smashing Pumpkins,197,2026-12-28 19:19:31
+875,Father And Son,Yusuf / Cat Stevens,221,2026-12-28 19:15:17
+876,Sometimes It Snows in April,Prince,409,2026-12-28 19:07:27
+877,Going To A Town,Rufus Wainwright,245,2026-12-28 19:02:46
+878,All I Want Is You,U2,390,2026-12-28 18:55:18
+879,Dat Komt Door Jou,Guus Meeuwis,287,2026-12-28 18:49:48
+880,Stand My Ground,Within Temptation,268,2026-12-28 18:44:40
+881,Faster,Within Temptation,264,2026-12-28 18:39:37
+882,Our House,"Crosby, Stills, Nash & Young",180,2026-12-28 18:36:11
+883,Guaranteed,Eddie Vedder,164,2026-12-28 18:33:02
+884,Bright Eyes,Art Garfunkel,239,2026-12-28 18:28:27
+885,Gravity,John Mayer,246,2026-12-28 18:23:45
+886,Berghain,ROSALÍA,179,2026-12-28 18:20:20
+887,Let's Dance - 2018 Remaster,David Bowie,458,2026-12-28 18:11:34
+888,Happier Than Ever,Billie Eilish,299,2026-12-28 18:05:50
+889,Owner of a Lonely Heart,Yes,269,2026-12-28 18:00:42
+890,Edge of Seventeen,Stevie Nicks,330,2026-12-28 17:54:23
+891,Stiekem Gedanst,Toontje Lager,215,2026-12-28 17:50:16
+892,Leave The Door Open,Bruno Mars,242,2026-12-28 17:45:38
+893,Light My Fire,The Doors,430,2026-12-28 17:37:24
+894,Morning Has Broken - Remastered 2021,Yusuf / Cat Stevens,199,2026-12-28 17:33:35
+895,Moonlight Shadow feat. Maggie Reilly (Originally Performed By Mike Oldfield) [Full Vocal Version],Paris Music,228,2026-12-28 17:29:14
+896,Tears Dry On Their Own,Amy Winehouse,185,2026-12-28 17:25:41
+897,What A Wonderful World,Louis Armstrong,139,2026-12-28 17:23:01
+898,Jungleland,Bruce Springsteen,573,2026-12-28 17:12:02
+899,"Jersey Girl - Live at Meadowlands Arena, E. Rutherford, NJ - July 1981",Bruce Springsteen,390,2026-12-28 17:04:33
+900,The Turn Of A Friendly Card - Part 1,The Alan Parsons Project,165,2026-12-28 17:01:24
+901,Not An Addict,K's Choice,288,2026-12-28 16:55:54
+902,Red Eyes,The War On Drugs,299,2026-12-28 16:50:10
+903,Bliss,Muse,251,2026-12-28 16:45:22
+904,"My Hero - Live at the Pantages Theatre, Los Angeles, CA - August 2006",Foo Fighters,291,2026-12-28 16:39:47
+905,Civil War,Guns N' Roses,462,2026-12-28 16:30:56
+906,Waiting On A Friend - Remastered 2009,The Rolling Stones,274,2026-12-28 16:25:41
+907,Oya Lélé,K3,225,2026-12-28 16:21:23
+908,Unchained Melody,The Righteous Brothers,218,2026-12-28 16:17:12
+909,Luv U More,Paul Elstak,231,2026-12-28 16:12:47
+910,1979 - Remastered 2012,The Smashing Pumpkins,266,2026-12-28 16:07:41
+911,Tinseltown in the Rain,The Blue Nile,358,2026-12-28 16:00:50
+912,Sabotage,Beastie Boys,178,2026-12-28 15:57:25
+913,Alors on danse - Radio Edit,Stromae,206,2026-12-28 15:53:28
+914,Runnin' with the Devil - 2015 Remaster,Van Halen,215,2026-12-28 15:49:21
+915,You'll Never Walk Alone,Lee Towers,175,2026-12-28 15:46:00
+916,You Give Love A Bad Name,Bon Jovi,223,2026-12-28 15:41:44
+917,Sebastian,Steve Harley & Cockney Rebel,418,2026-12-28 15:33:44
+918,Once in a Lifetime,Talking Heads,260,2026-12-28 15:28:46
+919,I Will Survive,Gloria Gaynor,296,2026-12-28 15:23:06
+920,New Kid in Town,Eagles,293,2026-12-28 15:17:30
+921,The Passenger,Iggy Pop,283,2026-12-28 15:12:04
+922,Mijn Houten Hart,De Poema's,259,2026-12-28 15:07:06
+923,Follow You Follow Me,Genesis,238,2026-12-28 15:02:32
+924,Je Blik Richting Mij,Bankzitters,146,2026-12-28 14:59:45
+925,De Diepte,S10,177,2026-12-28 14:56:22
+926,Bloemkôle,Oôs Joôs,216,2026-12-28 14:52:14
+927,Shout,Tears For Fears,394,2026-12-28 14:44:42
+928,I Want It That Way,Backstreet Boys,213,2026-12-28 14:40:37
+929,Let Her Go,Passenger,253,2026-12-28 14:35:46
+930,Have I Told You Lately,Van Morrison,260,2026-12-28 14:30:47
+931,Take A Chance On Me,ABBA,244,2026-12-28 14:26:07
+932,Candle In The Wind 1997,Elton John,250,2026-12-28 14:21:20
+933,I Bet You Look Good On The Dancefloor,Arctic Monkeys,174,2026-12-28 14:18:00
+934,Homecoming,Kanye West,203,2026-12-28 14:14:06
+935,Amigo,Chef'Special,180,2026-12-28 14:10:39
+936,Running To Stand Still,U2,257,2026-12-28 14:05:44
+937,Blauwe Ruis,BLØF,268,2026-12-28 14:00:36
+938,Dreamer,Supertramp,213,2026-12-28 13:56:31
+939,Go With The Flow,Queens of the Stone Age,187,2026-12-28 13:52:56
+940,Lola - Live,The Kinks,101,2026-12-28 13:51:00
+941,This Is What It Feels Like,Armin van Buuren,204,2026-12-28 13:47:05
+942,The Family Tree,VENICE,205,2026-12-28 13:43:09
+943,Belle Hélène,Doe Maar,170,2026-12-28 13:39:54
+944,You,Ten Sharp,273,2026-12-28 13:34:41
+945,Kids,MGMT,303,2026-12-28 13:28:53
+946,Real Men,Joe Jackson,243,2026-12-28 13:24:14
+947,Personal Jesus,Depeche Mode,296,2026-12-28 13:18:34
+948,Walk,Foo Fighters,257,2026-12-28 13:13:38
+949,She Flies On Strange Wings,Golden Earring,443,2026-12-28 13:05:09
+950,Smack My Bitch Up,The Prodigy,343,2026-12-28 12:58:35
+951,The Unforgiven II,Metallica,396,2026-12-28 12:50:59
+952,Papa Was A Rollin' Stone,The Temptations,705,2026-12-28 12:37:30
+953,Try,P!nk,248,2026-12-28 12:32:45
+954,On Melancholy Hill,Gorillaz,234,2026-12-28 12:28:16
+955,Arcade,Duncan Laurence,184,2026-12-28 12:24:45
+956,Roll Over Lay Down - Live,Status Quo,341,2026-12-28 12:18:14
+957,Prachtig Mooie Dag,Daniël Lohues,161,2026-12-28 12:15:09
+958,Born This Way,Lady Gaga,260,2026-12-28 12:10:10
+959,L'Amour Toujours,GIGI D'AGOSTINO,242,2026-12-28 12:05:32
+960,It's My Life,Talk Talk,232,2026-12-28 12:01:05
+961,How Soon Is Now? - 2011 Remaster,The Smiths,408,2026-12-28 11:53:16
+962,Thunder,Imagine Dragons,187,2026-12-28 11:49:41
+963,One More Time,Daft Punk,320,2026-12-28 11:43:33
+964,Breathe (In the Air),Pink Floyd,170,2026-12-28 11:40:18
+965,So Long,Fischer-Z,303,2026-12-28 11:34:30
+966,The Eve of the War (feat. Richard Burton & Justin Hayward),Jeff Wayne,547,2026-12-28 11:24:01
+967,Plush,Stone Temple Pilots,310,2026-12-28 11:18:05
+968,Afscheid Nemen Bestaat Niet,Marco Borsato,240,2026-12-28 11:13:29
+969,Ventura Highway,America,212,2026-12-28 11:09:25
+970,Lemon Tree,Fools Garden,191,2026-12-28 11:05:46
+971,Texas Sun,Khruangbin,253,2026-12-28 11:00:55
+972,Behind Blue Eyes,Limp Bizkit,270,2026-12-28 10:55:45
+973,Love Like Blood,Killing Joke,409,2026-12-28 10:47:56
+974,Girl,Anouk,211,2026-12-28 10:43:53
+975,Voulez-Vous,ABBA,309,2026-12-28 10:37:58
+976,Scenes from an Italian Restaurant,Billy Joel,457,2026-12-28 10:29:13
+977,Is She Really Going Out With Him? - Live,Joe Jackson,259,2026-12-28 10:24:16
+978,You Can Call Me Al,Paul Simon,281,2026-12-28 10:18:54
+979,Birds,Anouk,203,2026-12-28 10:15:00
+980,Simple Man,Lynyrd Skynyrd,357,2026-12-28 10:08:11
+981,Night Boat to Cairo,Madness,214,2026-12-28 10:04:05
+982,Red Red Wine,UB40,184,2026-12-28 10:00:34
+983,Sweet Home Alabama,Lynyrd Skynyrd,284,2026-12-28 09:55:08
+984,Het Is Een Nacht... (Levensecht),Guus Meeuwis,225,2026-12-28 09:50:49
+985,Christmas Lights,Coldplay,242,2026-12-28 09:46:11
+986,Chandelier,Sia,216,2026-12-28 09:42:02
+987,Eye of the Tiger,Survivor,244,2026-12-28 09:37:22
+988,Een Teken,Froukje,133,2026-12-28 09:34:50
+989,Heart-Shaped Box,Nirvana,281,2026-12-28 09:29:27
+990,Hedonism (Just Because You Feel Good),Skunk Anansie,207,2026-12-28 09:25:28
+991,Eyes Without A Face,Billy Idol,299,2026-12-28 09:19:45
+992,Rooster (2022 Remaster),Alice In Chains,374,2026-12-28 09:12:35
+993,Sgt. Pepper's Lonely Hearts Club Band - Remastered 2009,The Beatles,123,2026-12-28 09:10:13
+994,My Way,Herman Brood,284,2026-12-28 09:04:47
+995,Daughters,John Mayer,239,2026-12-28 09:00:12
+996,Tiny Dancer,Elton John,377,2026-12-28 08:52:59
+997,Fade Into You,Mazzy Star,296,2026-12-28 08:47:20
+998,Dark Necessities,Red Hot Chili Peppers,302,2026-12-28 08:41:33
+999,Sloop John B,The Beach Boys,180,2026-12-28 08:38:06
+1000,Europapa,Joost,160,2026-12-28 08:35:02
+1001,Diamonds on the Soles of Her Shoes,Paul Simon,351,2026-12-28 08:28:19
+1002,Bad Romance,Lady Gaga,295,2026-12-28 08:22:40
+1003,Changes - 2015 Remaster,David Bowie,218,2026-12-28 08:18:30
+1004,Breakfast In America,Supertramp,159,2026-12-28 08:15:27
+1005,Could You Be Loved,Bob Marley & The Wailers,237,2026-12-28 08:10:54
+1006,All I Want for Christmas Is You,Mariah Carey,242,2026-12-28 08:06:17
+1007,Crime Of The Century,Supertramp,333,2026-12-28 07:59:54
+1008,Blowin' in the Wind,Bob Dylan,169,2026-12-28 07:56:40
+1009,Les lacs du Connemara,Michel Sardou,364,2026-12-28 07:49:43
+1010,Massachusetts,Bee Gees,148,2026-12-28 07:46:53
+1011,Blauwe Dag,Suzan & Freek,183,2026-12-28 07:43:23
+1012,I Wanna Dance with Somebody (Who Loves Me),Whitney Houston,293,2026-12-28 07:37:47
+1013,Better Days,Dermot Kennedy,198,2026-12-28 07:33:59
+1014,Knockin' On Heaven's Door,Bob Dylan,150,2026-12-28 07:31:07
+1015,Daar Gaat Ze,Clouseau,229,2026-12-28 07:26:43
+1016,Pictures Of You - Remastered,The Cure,448,2026-12-28 07:18:08
+1017,I See Fire,Ed Sheeran,301,2026-12-28 07:12:23
+1018,End of Beginning,Djo,159,2026-12-28 07:09:20
+1019,One More Try - Remastered,George Michael,351,2026-12-28 07:02:37
+1020,Night Changes,One Direction,227,2026-12-28 06:58:17
+1021,Let's Go Crazy,Prince,279,2026-12-28 06:52:56
+1022,"Good Luck, Babe!",Chappell Roan,218,2026-12-28 06:48:45
+1023,Golden,Harry Styles,209,2026-12-28 06:44:45
+1024,Duurt Te Lang,Davina Michelle,154,2026-12-28 06:41:48
+1025,One of These Days,Pink Floyd,355,2026-12-28 06:35:00
+1026,Streets,Kensington,185,2026-12-28 06:31:27
+1027,Send Me An Angel,Scorpions,273,2026-12-28 06:26:13
+1028,Pompeii,Bastille,214,2026-12-28 06:22:07
+1029,"Vrijheid, Gelijkheid, Zusterschap",Sophie Straat,191,2026-12-28 06:18:28
+1030,Close to Me - 2006 Remaster,The Cure,203,2026-12-28 06:14:34
+1031,You Want It Darker,Leonard Cohen,284,2026-12-28 06:09:08
+1032,"A Boy Named Sue - Live at San Quentin State Prison, San Quentin, CA - February 1969",Johnny Cash,234,2026-12-28 06:04:39
+1033,Watskeburt?!,De Jeugd Van Tegenwoordig,376,2026-12-28 05:57:27
+1034,Lyin' Eyes - 2013 Remaster,Eagles,382,2026-12-28 05:50:08
+1035,Son Of A Preacher Man,Dusty Springfield,148,2026-12-28 05:47:18
+1036,Wannabe,Spice Girls,176,2026-12-28 05:43:55
+1037,Big in Japan,Alphaville,286,2026-12-28 05:38:27
+1038,Like a Rolling Stone,Bob Dylan,372,2026-12-28 05:31:19
+1039,Lovesong,The Cure,207,2026-12-28 05:27:22
+1040,Memories,Earth & Fire,200,2026-12-28 05:23:32
+1041,I Heard It Through The Grapevine,Creedence Clearwater Revival,664,2026-12-28 05:10:49
+1042,Adventure of a Lifetime,Coldplay,264,2026-12-28 05:05:46
+1043,Mrs. Robinson,Simon & Garfunkel,231,2026-12-28 05:01:21
+1044,Rain Down on Me,KANE,247,2026-12-28 04:56:37
+1045,Life's What You Make It - 1997 Remaster,Talk Talk,269,2026-12-28 04:51:28
+1046,Jailhouse Rock,Elvis Presley,149,2026-12-28 04:48:37
+1047,The Spirit Of Radio,Rush,296,2026-12-28 04:42:56
+1048,Later Als Ik Groter Ben,BLØF,204,2026-12-28 04:39:01
+1049,Zandloper,Typhoon,280,2026-12-28 04:33:39
+1050,Venus,Shocking Blue,188,2026-12-28 04:30:04
+1051,I Gotta Feeling,Black Eyed Peas,289,2026-12-28 04:24:32
+1052,Hammer To Fall,Queen,220,2026-12-28 04:20:19
+1053,Carry on Wayward Son,Kansas,323,2026-12-28 04:14:08
+1054,Jesus He Knows Me,Genesis,256,2026-12-28 04:09:13
+1055,Halo,Beyoncé,261,2026-12-28 04:04:13
+1056,Michelle - Remastered 2009,The Beatles,162,2026-12-28 04:01:06
+1057,Sailing,Rod Stewart,278,2026-12-28 03:55:47
+1058,I Alone,Live,231,2026-12-28 03:51:22
+1059,Candy,Paolo Nutini,299,2026-12-28 03:45:38
+1060,All I Need (feat. Beth Hirsch),Air,268,2026-12-28 03:40:30
+1061,How to Save a Life,The Fray,263,2026-12-28 03:35:28
+1062,Nederwiet,Doe Maar,414,2026-12-28 03:27:33
+1063,Common People - Full Length Version,Pulp,352,2026-12-28 03:20:49
+1064,Where Is The Love?,Black Eyed Peas,273,2026-12-28 03:15:36
+1065,9 Crimes,Damien Rice,218,2026-12-28 03:11:25
+1066,Hey Joe,Jimi Hendrix,210,2026-12-28 03:07:24
+1067,Mushanga,TOTO,335,2026-12-28 03:00:59
+1068,Human,The Killers,245,2026-12-28 02:56:17
+1069,Back Home,Golden Earring,232,2026-12-28 02:51:51
+1070,everything i wanted,Billie Eilish,245,2026-12-28 02:47:09
+1071,Army Dreamers,Kate Bush,174,2026-12-28 02:43:49
+1072,Baby Can I Hold You,Tracy Chapman,193,2026-12-28 02:40:07
+1073,Vlinder,Rowwen Hèze,231,2026-12-28 02:35:42
+1074,Go Like Elijah,Chi Coltrane,242,2026-12-28 02:31:04
+1075,Sharp Dressed Man (2008 Remaster),ZZ Top,258,2026-12-28 02:26:08
+1076,Tainted Love,Soft Cell,154,2026-12-28 02:23:11
+1077,Everglow,Coldplay,283,2026-12-28 02:17:46
+1078,Kristallnaach,BAP,299,2026-12-28 02:12:03
+1079,Bitterzoet,Eefje de Visser,239,2026-12-28 02:07:28
+1080,Find The River,R.E.M.,230,2026-12-28 02:03:04
+1081,good 4 u,Olivia Rodrigo,178,2026-12-28 01:59:40
+1082,Bloedend Hart,De Dijk,228,2026-12-28 01:55:18
+1083,Bestel Mar,Rowwen Hèze,187,2026-12-28 01:51:44
+1084,THE LONELIEST,Måneskin,247,2026-12-28 01:47:00
+1085,cardigan,Taylor Swift,240,2026-12-28 01:42:24
+1086,Let Me Entertain You,Robbie Williams,262,2026-12-28 01:37:23
+1087,Munich,Editors,226,2026-12-28 01:33:03
+1088,True Colors,Cyndi Lauper,228,2026-12-28 01:28:42
+1089,Sweet Disposition,The Temper Trap,236,2026-12-28 01:24:10
+1090,At Last,Etta James,180,2026-12-28 01:20:44
+1091,Here I Go Again - 1987 Version / 2018 Remaster,Whitesnake,275,2026-12-28 01:15:27
+1092,Weekend,Earth & Fire,215,2026-12-28 01:11:20
+1093,Year Of Summer,Wildstylez,174,2026-12-28 01:08:00
+1094,Feeling Good,Nina Simone,174,2026-12-28 01:04:40
+1095,The Real Slim Shady,Eminem,284,2026-12-28 00:59:14
+1096,"Comptine d'un autre été, l'après-midi",Yann Tiersen,141,2026-12-28 00:56:32
+1097,Sky and Sand,Paul Kalkbrenner,230,2026-12-28 00:52:07
+1098,Strawberry Fields Forever,The Beatles,272,2026-12-28 00:46:55
+1099,Woman in Love,Barbra Streisand,233,2026-12-28 00:42:26
+1100,Beautiful Noise,Neil Diamond,191,2026-12-28 00:38:47
+1101,It's A Long Way There - Remastered 2022,Little River Band,523,2026-12-28 00:28:46
+1102,Con Te Partirò,Andrea Bocelli,251,2026-12-28 00:23:58
+1103,Pure Morning,Placebo,255,2026-12-28 00:19:05
+1104,Hunger Strike,Temple Of The Dog,246,2026-12-28 00:14:22
+1105,De Zon Op,Diggy Dex,208,2026-12-28 00:10:23
+1106,She's A Rainbow,The Rolling Stones,254,2026-12-28 00:05:31
+1107,In-A-Gadda-Da-Vida - 2006 Remaster Full-Length,Iron Butterfly,1024,2026-12-27 23:45:55
+1108,Rosie,Claw Boys Claw,264,2026-12-27 23:40:51
+1109,Lost,Anouk,222,2026-12-27 23:36:36
+1110,Pain,The War On Drugs,331,2026-12-27 23:30:16
+1111,Four Seasons In One Day,Crowded House,170,2026-12-27 23:27:00
+1112,Here Without You,3 Doors Down,239,2026-12-27 23:22:26
+1113,Time is Running Out,Muse,237,2026-12-27 23:17:54
+1114,Zij,Marco Borsato,245,2026-12-27 23:13:13
+1115,Get Back - Remastered 2009,The Beatles,189,2026-12-27 23:09:35
+1116,Goodbye Stranger - Remastered 2026,Supertramp,351,2026-12-27 23:02:52
+1117,Opalite,Taylor Swift,235,2026-12-27 22:58:21
+1118,Live to Tell,Madonna,352,2026-12-27 22:51:37
+1119,This Town,Niall Horan,233,2026-12-27 22:47:09
+1120,I Have A Dream,ABBA,285,2026-12-27 22:41:42
+1121,Our House,Madness,203,2026-12-27 22:37:48
+1122,Don't Give Up The Fight,Racoon,212,2026-12-27 22:33:44
+1123,"More Than A Woman - From ""Saturday Night Fever"" Soundtrack",Bee Gees,196,2026-12-27 22:29:59
+1124,Nookie,Limp Bizkit,290,2026-12-27 22:24:26
+1125,California Love - Original Version,2Pac,285,2026-12-27 22:18:59
+1126,You've Got a Friend,Carole King,310,2026-12-27 22:13:03
+1127,Crazy On You - Remastered 1997,Heart,291,2026-12-27 22:07:29
+1128,The Lady In Red,Chris de Burgh,258,2026-12-27 22:02:33
+1129,Dromen Zijn Bedrog,Marco Borsato,243,2026-12-27 21:57:54
+1130,The Man Who Sold the World - 2015 Remaster,David Bowie,241,2026-12-27 21:53:17
+1131,My Silver Lining,First Aid Kit,215,2026-12-27 21:49:09
+1132,You're the Voice,John Farnham,301,2026-12-27 21:43:24
+1133,Adagio for Strings,Tiësto,443,2026-12-27 21:34:54
+1134,Uncertain Smile,The The,412,2026-12-27 21:27:01
+1135,White Room,Cream,298,2026-12-27 21:21:18
+1136,The Gambler,Kenny Rogers,215,2026-12-27 21:17:11
+1137,Kiwi,Harry Styles,176,2026-12-27 21:13:49
+1138,De Leven,Sef,234,2026-12-27 21:09:20
+1139,My Heart Will Go On,Céline Dion,283,2026-12-27 21:03:55
+1140,How Do I Say Goodbye,Dean Lewis,164,2026-12-27 21:00:47
+1141,When The Sun Goes Down,Arctic Monkeys,202,2026-12-27 20:56:55
+1142,Bad Dreams,Teddy Swims,185,2026-12-27 20:53:23
+1143,Brown Sugar,The Rolling Stones,229,2026-12-27 20:48:59
+1144,Why Worry - Remastered 1996,Dire Straits,505,2026-12-27 20:39:19
+1145,Million Years Ago,Adele,227,2026-12-27 20:34:59
+1146,Als Ik God Was,Froukje,172,2026-12-27 20:31:41
+1147,Human,Rag'n'Bone Man,200,2026-12-27 20:27:51
+1148,Wanna Be Startin' Somethin',Michael Jackson,363,2026-12-27 20:20:53
+1149,Sir Duke,Stevie Wonder,233,2026-12-27 20:16:26
+1150,Ik Wou Dat Ik Jou Was,Veldhuis & Kemper,237,2026-12-27 20:11:54
+1151,Dance Me to the End of Love,Leonard Cohen,280,2026-12-27 20:06:32
+1152,Band On The Run - 2010 Remaster,Paul McCartney,313,2026-12-27 20:00:32
+1153,You Have Been Loved,George Michael,331,2026-12-27 19:54:12
+1154,Never Be Clever,Herman Brood & His Wild Romance,183,2026-12-27 19:50:42
+1155,Black Betty,Ram Jam,240,2026-12-27 19:46:06
+1156,The Reflex - Single Version; 2010 Remaster,Duran Duran,267,2026-12-27 19:40:58
+1157,Mooi Liedje,Acda en de Munnik,179,2026-12-27 19:37:33
+1158,Stapelgek,Bankzitters,175,2026-12-27 19:34:11
+1159,Ik Meen 't,Andre Hazes,214,2026-12-27 19:30:06
+1160,Beds Are Burning,Midnight Oil,255,2026-12-27 19:25:13
+1161,Friends Will Be Friends,Queen,253,2026-12-27 19:20:23
+1162,Take The Long Way Home - Remastered 2010,Supertramp,309,2026-12-27 19:14:28
+1163,Sugardaddy,Roxy Dekker,132,2026-12-27 19:11:56
+1164,La solitudine,Laura Pausini,241,2026-12-27 19:07:20
+1165,Road to Nowhere - 2005 Remaster,Talking Heads,260,2026-12-27 19:02:21
+1166,Black or White,Michael Jackson,256,2026-12-27 18:57:27
+1167,That's Life,Frank Sinatra,187,2026-12-27 18:53:52
+1168,Undisclosed Desires,Muse,235,2026-12-27 18:49:22
+1169,Better Man,Pearl Jam,269,2026-12-27 18:44:13
+1170,Killer / Papa Was a Rollin' Stone,George Michael,255,2026-12-27 18:39:20
+1171,Dromen In Kleur,Suzan & Freek,202,2026-12-27 18:35:28
+1172,Love Hurts,Nazareth,233,2026-12-27 18:31:00
+1173,Big Love,Fleetwood Mac,219,2026-12-27 18:26:49
+1174,I'm Not so Tough,Ilse DeLange,268,2026-12-27 18:21:41
+1175,Listen To Your Heart,Roxette,328,2026-12-27 18:15:24
+1176,Marian,The Cats,240,2026-12-27 18:10:48
+1177,Blaosmuziek,Gé Reinders,232,2026-12-27 18:06:22
+1178,Your Love,The Outfield,222,2026-12-27 18:02:07
+1179,The Dolphin's Cry,Live,264,2026-12-27 17:57:03
+1180,Bird of Paradise,Snowy White,281,2026-12-27 17:51:40
+1181,I'll Take Care Of You,"Beth Hart, Joe Bonamassa",313,2026-12-27 17:45:40
+1182,Dat Ik Je Mis,Maaike Ouboter,256,2026-12-27 17:40:46
+1183,If You Tolerate This Your Children Will Be Next,Manic Street Preachers,291,2026-12-27 17:35:11
+1184,In Bloom,Nirvana,255,2026-12-27 17:30:18
+1185,Think I'm In Love With You (With Dua Lipa) (Live From The 59th ACM Awards),Chris Stapleton,277,2026-12-27 17:25:00
+1186,Sandstorm,Darude,225,2026-12-27 17:20:41
+1187,Il Volo,Zucchero,331,2026-12-27 17:14:21
+1188,Radio,Rammstein,277,2026-12-27 17:09:02
+1189,I Have Nothing,Whitney Houston,289,2026-12-27 17:03:30
+1190,Use Somebody,Kings of Leon,231,2026-12-27 16:59:05
+1191,When I Was Your Man,Bruno Mars,214,2026-12-27 16:54:59
+1192,Het Land Van Maas En Waal,Boudewijn de Groot,180,2026-12-27 16:51:33
+1193,De Stad Amsterdam,Acda en de Munnik,145,2026-12-27 16:48:46
+1194,In a Lifetime,Clannad,188,2026-12-27 16:45:10
+1195,The Unforgiven III,Metallica,467,2026-12-27 16:36:14
+1196,All The Small Things,blink-182,167,2026-12-27 16:33:02
+1197,Is Dit Alles,Doe Maar,324,2026-12-27 16:26:50
+1198,TEXAS HOLD 'EM,Beyoncé,233,2026-12-27 16:22:22
+1199,Miss You,The Rolling Stones,289,2026-12-27 16:16:50
+1200,Black Magic Woman,Santana,196,2026-12-27 16:13:05
+1201,Locked out of Heaven,Bruno Mars,233,2026-12-27 16:08:37
+1202,West End Girls,Pet Shop Boys,240,2026-12-27 16:04:00
+1203,Hilversum 3,Herman van Veen,233,2026-12-27 15:59:33
+1204,Dodenrit,Drs. P,312,2026-12-27 15:53:35
+1205,Denis - Remastered 2001,Blondie,139,2026-12-27 15:50:55
+1206,Another One Bites The Dust,Queen,215,2026-12-27 15:46:48
+1207,You Took The Words Right Out Of My Mouth - Live From United States / 1993 / Remastered 2006,Meat Loaf,395,2026-12-27 15:39:14
+1208,Walk On the Wild Side,Lou Reed,256,2026-12-27 15:34:20
+1209,Why Does My Heart Feel So Bad?,Moby,265,2026-12-27 15:29:16
+1210,Hijo de la Luna,Mecano,259,2026-12-27 15:24:18
+1211,Als Het Golft,De Dijk,214,2026-12-27 15:20:12
+1212,Pyro,Kings of Leon,251,2026-12-27 15:15:24
+1213,The Way You Make Me Feel - 2012 Remaster,Michael Jackson,298,2026-12-27 15:09:41
+1214,Leef,André Hazes Jr.,218,2026-12-27 15:05:31
+1215,Question,The Moody Blues,344,2026-12-27 14:58:55
+1216,Mia,Gorki,332,2026-12-27 14:52:34
+1217,Oh Well (Pt. 2) - 2013 Remaster,Fleetwood Mac,340,2026-12-27 14:46:03
+1218,So Far Away - Remastered 1996,Dire Straits,306,2026-12-27 14:40:11
+1219,Jumpin' Jack Flash,The Rolling Stones,223,2026-12-27 14:35:55
+1220,Avalon,Roxy Music,257,2026-12-27 14:31:00
+1221,Love Story (Taylor’s Version),Taylor Swift,236,2026-12-27 14:26:29
+1222,Stiekem,Maan,203,2026-12-27 14:22:36
+1223,Somebody Told Me,The Killers,197,2026-12-27 14:18:49
+1224,Bedshaped,Keane,278,2026-12-27 14:13:30
+1225,Virtual Insanity,Jamiroquai,228,2026-12-27 14:09:08
+1226,Praying for Time - 2010 Remastered Version,George Michael,281,2026-12-27 14:03:45
+1227,Niet Voor Het Laatst,Rob De Nijs,260,2026-12-27 13:58:46
+1228,Down Down,Status Quo,325,2026-12-27 13:52:33
+1229,"So Long, Marianne",Leonard Cohen,340,2026-12-27 13:46:02
+1230,Amerika,Rammstein,227,2026-12-27 13:41:42
+1231,Ain't Got No / I Got Life,Nina Simone,141,2026-12-27 13:39:00
+1232,Holiday,Green Day,233,2026-12-27 13:34:32
+1233,Lust For Life,Iggy Pop,314,2026-12-27 13:28:32
+1234,Fluorescent Adolescent,Arctic Monkeys,173,2026-12-27 13:25:12
+1235,Hoe Het Danst,Marco Borsato,253,2026-12-27 13:20:22
+1236,Club Tropicana,Wham!,266,2026-12-27 13:15:16
+1237,Adem Je In,S10,226,2026-12-27 13:10:56
+1238,Off the Wall,Michael Jackson,246,2026-12-27 13:06:14
+1239,Sailing To Philadelphia,Mark Knopfler,353,2026-12-27 12:59:28
+1240,Kingston Town,UB40,232,2026-12-27 12:55:02
+1241,Cupido,Bankzitters,143,2026-12-27 12:52:17
+1242,"Anyplace, Anywhere, Anytime (Karaoke Version) - Originally Performed By Nena & Kim Wilde",Albert 2 Stone,225,2026-12-27 12:47:58
+1243,Oscar Winning Tears.,RAYE,184,2026-12-27 12:44:27
+1244,Manchild,Sabrina Carpenter,214,2026-12-27 12:40:22
+1245,Madness,Muse,281,2026-12-27 12:34:59
+1246,Pa,Doe Maar,220,2026-12-27 12:30:47
+1247,Just the Way You Are,Bruno Mars,221,2026-12-27 12:26:33
+1248,lippy kids,Elbow,366,2026-12-27 12:19:32
+1249,My Sweet Lord - 2014 Remaster,George Harrison,281,2026-12-27 12:14:09
+1250,Words,Bee Gees,198,2026-12-27 12:10:21
+1251,Glory Days,Bruce Springsteen,258,2026-12-27 12:05:24
+1252,Proud Mary,Creedence Clearwater Revival,187,2026-12-27 12:01:49
+1253,Laat Me Los,S10,238,2026-12-27 11:57:16
+1254,Resistance,Muse,347,2026-12-27 11:50:37
+1255,Love The Way You Lie,Eminem,263,2026-12-27 11:45:35
+1256,Save Your Tears,The Weeknd,216,2026-12-27 11:41:27
+1257,Bagagedrager,Spinvis,375,2026-12-27 11:34:17
+1258,Just Can't Get Enough - Live,Depeche Mode,364,2026-12-27 11:27:19
+1259,Perhaps Love,John Denver,179,2026-12-27 11:23:54
+1260,Hier encore,Charles Aznavour,143,2026-12-27 11:21:09
+1261,Black Velvet,Alannah Myles,287,2026-12-27 11:15:39
+1262,Two Out of Three Ain't Bad,Meat Loaf,326,2026-12-27 11:09:24
+1263,To Love Somebody,Bee Gees,182,2026-12-27 11:05:55
+1264,Do They Know It's Christmas? - 1984 Version,Band Aid,223,2026-12-27 11:01:39
+1265,We Are The People,Empire Of The Sun,267,2026-12-27 10:56:32
+1266,"Night Fever - From ""Saturday Night Fever"" Soundtrack",Bee Gees,212,2026-12-27 10:52:28
+1267,Voodoo Child (Slight Return),Jimi Hendrix,313,2026-12-27 10:46:28
+1268,Wat Zou Je Doen?,BLØF,291,2026-12-27 10:40:54
+1269,You Know I'm No Good,Amy Winehouse,257,2026-12-27 10:35:59
+1270,I Can't Sleep Without You - Live,Golden Earring,207,2026-12-27 10:32:00
+1271,Anti-Hero,Taylor Swift,201,2026-12-27 10:28:10
+1272,The Times They Are A-Changin',Bob Dylan,197,2026-12-27 10:24:23
+1273,La Isla Bonita,Madonna,243,2026-12-27 10:19:45
+1274,Sowing The Seeds Of Love,Tears For Fears,379,2026-12-27 10:12:29
+1275,Guilty (feat. Barry Gibb),Barbra Streisand,267,2026-12-27 10:07:22
+1276,Follow The Sun,Xavier Rudd,256,2026-12-27 10:02:28
+1277,Gimme All Your Lovin',ZZ Top,241,2026-12-27 09:57:51
+1278,I Follow Rivers,Triggerfinger,217,2026-12-27 09:53:41
+1279,Can't Hold Us (feat. Ray Dalton),Macklemore,258,2026-12-27 09:48:45
+1280,You Do Something To Me,Paul Weller,219,2026-12-27 09:44:34
+1281,Trouble,Coldplay,273,2026-12-27 09:39:19
+1282,Everybody (Backstreet's Back) - Radio Edit,Backstreet Boys,225,2026-12-27 09:35:00
+1283,London Calling,The Clash,200,2026-12-27 09:31:11
+1284,Hard Sun,Eddie Vedder,322,2026-12-27 09:25:01
+1285,What's Love Got to Do with It,Tina Turner,227,2026-12-27 09:20:40
+1286,Frozen,Madonna,367,2026-12-27 09:13:38
+1287,Hier Komt De Storm,Frank Boeijen Groep,393,2026-12-27 09:06:07
+1288,With Arms Wide Open,Creed,275,2026-12-27 09:00:51
+1289,White Flag,Dido,240,2026-12-27 08:56:15
+1290,Grenade,Bruno Mars,222,2026-12-27 08:52:00
+1291,Home by the Sea - 2007 Remaster,Genesis,308,2026-12-27 08:46:07
+1292,Ze Huilt Maar Ze Lacht,Maan,187,2026-12-27 08:42:32
+1293,Locomotive Breath,Jethro Tull,266,2026-12-27 08:37:27
+1294,Vriendschap,Het Goede Doel,247,2026-12-27 08:32:42
+1295,Nice To Each Other,Olivia Dean,209,2026-12-27 08:28:42
+1296,Glycerine - Remastered,Bush,266,2026-12-27 08:23:36
+1297,Heaven Knows I'm Miserable Now - 2011 Remaster,The Smiths,216,2026-12-27 08:19:28
+1298,Teach Your Children,"Crosby, Stills, Nash & Young",173,2026-12-27 08:16:09
+1299,Wanted Dead Or Alive,Bon Jovi,309,2026-12-27 08:10:14
+1300,Castle on the Hill,Ed Sheeran,261,2026-12-27 08:05:14
+1301,Listen to the Music,The Doobie Brothers,227,2026-12-27 08:00:53
+1302,Keep on Loving You,REO Speedwagon,200,2026-12-27 07:57:03
+1303,Because the Night,Patti Smith,205,2026-12-27 07:53:08
+1304,Autobahn,Kraftwerk,867,2026-12-27 07:36:32
+1305,Teenage Dirtbag,Wheatus,242,2026-12-27 07:31:54
+1306,Need Your Love So Bad,Fleetwood Mac,233,2026-12-27 07:27:26
+1307,Going Home: Theme Of The Local Hero,Mark Knopfler,299,2026-12-27 07:21:43
+1308,Shake It Off (Taylor's Version),Taylor Swift,219,2026-12-27 07:17:31
+1309,Voltooid Verleden Tijd,IOS,294,2026-12-27 07:11:53
+1310,Rebel Rebel,David Bowie,191,2026-12-27 07:08:14
+1311,Farewell To The Fairground,White Lies,257,2026-12-27 07:03:19
+1312,Message To My Girl,Split Enz,244,2026-12-27 06:58:39
+1313,Little Wing,Jimi Hendrix,146,2026-12-27 06:55:51
+1314,Zwoele Zomernachten,Rutger van Barneveld,195,2026-12-27 06:52:07
+1315,Voor Ik Vergeet,Spinvis,265,2026-12-27 06:47:02
+1316,Caribbean Blue - 2009 Remaster,Enya,240,2026-12-27 06:42:27
+1317,No Good (Start the Dance),The Prodigy,380,2026-12-27 06:35:10
+1318,Breathe,The Prodigy,336,2026-12-27 06:28:44
+1319,Let Love Rule,Lenny Kravitz,342,2026-12-27 06:22:11
+1320,Cambodia,Kim Wilde,236,2026-12-27 06:17:40
+1321,90s Kid,DI-RECT,199,2026-12-27 06:13:51
+1322,De Boer Dat Is De Keerl,Normaal,239,2026-12-27 06:09:16
+1323,Ik Leef M'n Eigen Leven,Andre Hazes,291,2026-12-27 06:03:42
+1324,Mirrors,Justin Timberlake,486,2026-12-27 05:54:24
+1325,A Change Is Gonna Come,Sam Cooke,191,2026-12-27 05:50:44
+1326,Heaven Must Be Missing An Angel - Pt. 1,Tavares,390,2026-12-27 05:43:16
+1327,Still D.R.E.,Dr. Dre,271,2026-12-27 05:38:05
+1328,I Want You,Elvis Costello & The Attractions,401,2026-12-27 05:30:24
+1329,The Devil Made Me Do It,Golden Earring,206,2026-12-27 05:26:28
+1330,I Wish It Would Rain Down - 2016 Remaster,Phil Collins,328,2026-12-27 05:20:11
+1331,Stars,Simply Red,249,2026-12-27 05:15:26
+1332,Top Of The World,Carpenters,179,2026-12-27 05:12:00
+1333,Poker Face,Lady Gaga,237,2026-12-27 05:07:27
+1334,Midnight Train to Georgia,Gladys Knight & The Pips,279,2026-12-27 05:02:06
+1335,Walking On A Dream,Empire Of The Sun,198,2026-12-27 04:58:18
+1336,Times Like These,Foo Fighters,266,2026-12-27 04:53:13
+1337,Living in Another World - 1997 Remaster,Talk Talk,418,2026-12-27 04:45:13
+1338,Raspberry Beret,Prince,215,2026-12-27 04:41:06
+1339,Baggy Trousers,Madness,167,2026-12-27 04:37:54
+1340,august,Taylor Swift,262,2026-12-27 04:32:53
+1341,Out of Touch,Daryl Hall & John Oates,250,2026-12-27 04:28:06
+1342,Silence (feat. Sarah McLachlan) - DJ Tiësto's in Search of Sunrise Remix,Delerium,694,2026-12-27 04:14:49
+1343,Nights On Broadway,Bee Gees,271,2026-12-27 04:09:37
+1344,Eternal Flame,The Bangles,238,2026-12-27 04:05:04
+1345,Lonely Boy,The Black Keys,194,2026-12-27 04:01:21
+1346,Scarlet Ribbons,The Cats,197,2026-12-27 03:57:35
+1347,It's a Sin - 2018 Remaster,Pet Shop Boys,299,2026-12-27 03:51:51
+1348,Verdammt Ich lieb' dich,Matthias Reim,220,2026-12-27 03:47:39
+1349,The Living Years,Mike + The Mechanics,332,2026-12-27 03:41:17
+1350,LA Song,Beth Hart,217,2026-12-27 03:37:08
+1351,Home,Dotan,268,2026-12-27 03:32:00
+1352,"Oxygène, Pt. 4",Jean-Michel Jarre,246,2026-12-27 03:27:17
+1353,when the party's over,Billie Eilish,196,2026-12-27 03:23:32
+1354,Forever Autumn,Jeff Wayne,462,2026-12-27 03:14:41
+1355,Road Trippin',Red Hot Chili Peppers,205,2026-12-27 03:10:46
+1356,Never Gonna Give You Up,Rick Astley,214,2026-12-27 03:06:40
+1357,SOS,ABBA,202,2026-12-27 03:02:48
+1358,We Come 1,Adam Beyer,184,2026-12-27 02:59:17
+1359,Stand By Me,Ben E. King,180,2026-12-27 02:55:50
+1360,Non non rien n'a changé,Les Poppys,190,2026-12-27 02:52:12
+1361,Roadhouse Blues,The Doors,244,2026-12-27 02:47:32
+1362,"It Must Have Been Love - From the Film ""Pretty Woman""",Roxette,260,2026-12-27 02:42:34
+1363,'n Vriend,Andre Hazes,297,2026-12-27 02:36:52
+1364,Zaterdag,BLØF,285,2026-12-27 02:31:25
+1365,No Ordinary Love,Sade,440,2026-12-27 02:22:59
+1366,Pijnstiller,Suzan & Freek,171,2026-12-27 02:19:42
+1367,September Morn,Neil Diamond,232,2026-12-27 02:15:16
+1368,War,Kensington,177,2026-12-27 02:11:53
+1369,Fly Me To The Moon,Frank Sinatra,147,2026-12-27 02:09:04
+1370,In the Blood,John Mayer,245,2026-12-27 02:04:23
+1371,El Condor Pasa (If I Could),Simon & Garfunkel,189,2026-12-27 02:00:46
+1372,Mr. Jones,Counting Crows,272,2026-12-27 01:55:33
+1373,Alles Wat Ademt,Rob De Nijs,226,2026-12-27 01:51:13
+1374,The Promise You Made,Cock Robin,235,2026-12-27 01:46:42
+1375,Everybody's Changing,Keane,216,2026-12-27 01:42:34
+1376,The Subway,Chappell Roan,252,2026-12-27 01:37:45
+1377,I Wish,Stevie Wonder,252,2026-12-27 01:32:55
+1378,Dani California,Red Hot Chili Peppers,282,2026-12-27 01:27:30
+1379,Almost Cut My Hair,"Crosby, Stills, Nash & Young",269,2026-12-27 01:22:21
+1380,The One I Love,R.E.M.,198,2026-12-27 01:18:34
+1381,When I'm Sixty Four,The Beatles,159,2026-12-27 01:15:31
+1382,My Body Isn't Ready,sombr,217,2026-12-27 01:11:21
+1383,Josephine,Chris Rea,238,2026-12-27 01:06:48
+1384,Droomland,Andre Hazes,208,2026-12-27 01:02:49
+1385,Empire State of Mind (Part II) Broken Down,Alicia Keys,216,2026-12-27 00:58:40
+1386,Daughter,Pearl Jam,236,2026-12-27 00:54:10
+1387,Pretty Fly (For A White Guy),The Offspring,189,2026-12-27 00:50:33
+1388,Red Right Hand,Nick Cave & The Bad Seeds,373,2026-12-27 00:43:25
+1389,Golden Years - 2016 Remaster,David Bowie,243,2026-12-27 00:38:45
+1390,Man On The Moon,R.E.M.,314,2026-12-27 00:32:44
+1391,Tequila Sunrise - 2013 Remaster,Eagles,173,2026-12-27 00:29:26
+1392,Unstoppable,Sia,218,2026-12-27 00:25:15
+1393,Tell Him (Duet with Barbra Streisand),Barbra Streisand,291,2026-12-27 00:19:41
+1394,Heading Up High,Armin van Buuren,233,2026-12-27 00:15:13
+1395,New York State of Mind,Billy Joel,363,2026-12-27 00:08:16
+1396,I Just Can't Help Believin' - Remastered [Live],Elvis Presley,281,2026-12-27 00:02:53
+1397,Stranger in Moscow,Michael Jackson,344,2026-12-26 23:56:17
+1398,Niets Tussen,Froukje,180,2026-12-26 23:52:51
+1399,Wake Me Up Before You Go-Go,Wham!,231,2026-12-26 23:48:25
+1400,If You Leave Me Now,Chicago,235,2026-12-26 23:43:55
+1401,Since I've Been Loving You - Remaster,Led Zeppelin,444,2026-12-26 23:35:24
+1402,Memory,Barbra Streisand,235,2026-12-26 23:30:54
+1403,I Still Cry,Ilse DeLange,274,2026-12-26 23:25:39
+1404,Candy,Iggy Pop,253,2026-12-26 23:20:48
+1405,Babydoll,Jamie Miller,179,2026-12-26 23:17:23
+1406,Dive,Olivia Dean,201,2026-12-26 23:13:32
+1407,"You're The First, The Last, My Everything",Barry White,276,2026-12-26 23:08:14
+1408,Hurt,Christina Aguilera,243,2026-12-26 23:03:35
+1409,Mad World,Gary Jules,190,2026-12-26 22:59:57
+1410,Killing Me Softly With His Song,Fugees,299,2026-12-26 22:54:14
+1411,Thinking out Loud,Ed Sheeran,282,2026-12-26 22:48:50
+1412,champagne problems,Taylor Swift,244,2026-12-26 22:44:10
+1413,Mooie Dag,BLØF,279,2026-12-26 22:38:50
+1414,At Seventeen,Janis Ian,260,2026-12-26 22:33:52
+1415,Flink Zijn - Live,Paul de Leeuw,254,2026-12-26 22:29:00
+1416,Motorcycle Emptiness,Manic Street Preachers,306,2026-12-26 22:23:09
+1417,Instant Crush (feat. Julian Casablancas),Daft Punk,338,2026-12-26 22:16:41
+1418,King Kunta,Kendrick Lamar,235,2026-12-26 22:12:11
+1419,Hungry Heart,Bruce Springsteen,199,2026-12-26 22:08:22
+1420,Scarborough Fair / Canticle,Simon & Garfunkel,194,2026-12-26 22:04:39
+1421,Miracle,Ilse DeLange,270,2026-12-26 21:59:29
+1422,Times Are Changing,DI-RECT,206,2026-12-26 21:55:32
+1423,Shiny Happy People,R.E.M.,226,2026-12-26 21:51:13
+1424,As,Stevie Wonder,428,2026-12-26 21:43:01
+1425,So Lonely,The Police,290,2026-12-26 21:37:28
+1426,Het Laatste Rondje,Andre Hazes,260,2026-12-26 21:32:29
+1427,Dirty Old Town,The Pogues,225,2026-12-26 21:28:10
+1428,Lazarus,David Bowie,384,2026-12-26 21:20:49
+1429,Lush Life,Zara Larsson,201,2026-12-26 21:16:58
+1430,the cure,Olivia Rodrigo,297,2026-12-26 21:11:17
+1431,Grace,Jeff Buckley,322,2026-12-26 21:05:07
+1432,Treat People With Kindness,Harry Styles,197,2026-12-26 21:01:20
+1433,Too Much Love Will Kill You,Brian May,269,2026-12-26 20:56:11
+1434,Ich bin wie du,Marianne Rosenberg,218,2026-12-26 20:52:01
+1435,Way down We Go,KALEO,214,2026-12-26 20:47:55
+1436,House For Sale,Lucifer,281,2026-12-26 20:42:33
+1437,Broken Wings,Mr. Mister,344,2026-12-26 20:35:57
+1438,Binnen Zonder Kloppen,De Dijk,284,2026-12-26 20:30:32
+1439,Eternity,Alex Warren,190,2026-12-26 20:26:54
+1440,All I Ask,Adele,272,2026-12-26 20:21:42
+1441,Babooshka - 2018 Remaster,Kate Bush,199,2026-12-26 20:17:53
+1442,Shape of You,Ed Sheeran,234,2026-12-26 20:13:24
+1443,Welcome to the DCC,Nothing But Thieves,198,2026-12-26 20:09:37
+1444,Bullet With Butterfly Wings - Remastered 2012,The Smashing Pumpkins,258,2026-12-26 20:04:40
+1445,Ride,Twenty One Pilots,215,2026-12-26 20:00:34
+1446,Songbird (Songbird),Eva Cassidy,224,2026-12-26 19:56:17
+1447,Epic,Faith No More,294,2026-12-26 19:50:39
+1448,'39,Queen,211,2026-12-26 19:46:37
+1449,Ziggy Stardust - 2012 Remaster,David Bowie,194,2026-12-26 19:42:54
+1450,Dazed and Confused - 1990 Remaster,Led Zeppelin,386,2026-12-26 19:35:31
+1451,Abracadabra,Lady Gaga,223,2026-12-26 19:31:14
+1452,Ordinary Love - Extraordinary Mix,U2,227,2026-12-26 19:26:53
+1453,Skandal im Sperrbezirk,Spider Murphy Gang,220,2026-12-26 19:22:40
+1454,Love Is A Losing Game,Amy Winehouse,154,2026-12-26 19:19:43
+1455,Golden,HUNTR/X,195,2026-12-26 19:16:00
+1456,Liberian Girl - 2012 Remastered Version,Michael Jackson,233,2026-12-26 19:11:32
+1457,All I Want,Kodaline,306,2026-12-26 19:05:41
+1458,Before You Go,Lewis Capaldi,215,2026-12-26 19:01:34
+1459,Cose Della Vita (with Tina Turner),Eros Ramazzotti,298,2026-12-26 18:55:52
+1460,Hallelujah,Lisa Lois,226,2026-12-26 18:51:32
+1461,Last Resort,Papa Roach,200,2026-12-26 18:47:42
+1462,Hymn for the Weekend,Coldplay,258,2026-12-26 18:42:45
+1463,Super Trouper,ABBA,253,2026-12-26 18:37:55
+1464,Something in the Orange,Zach Bryan,228,2026-12-26 18:33:33
+1465,You Say,Lauren Daigle,275,2026-12-26 18:28:17
+1466,Pamela,TOTO,310,2026-12-26 18:22:21
+1467,Domino,Clouseau,248,2026-12-26 18:17:37
+1468,Geef Je Hart Niet Zomaar Weg,Racoon,245,2026-12-26 18:12:55
+1469,Magnificent (She Says),Elbow,265,2026-12-26 18:07:51
+1470,Isn't She Lovely,Stevie Wonder,394,2026-12-26 18:00:18
+1471,Whatever It Takes,Imagine Dragons,201,2026-12-26 17:56:27
+1472,Tankstation,Hiigo,202,2026-12-26 17:52:34
+1473,Heart Of Glass,Blondie,229,2026-12-26 17:48:11
+1474,Make It Wit Chu,Queens of the Stone Age,290,2026-12-26 17:42:37
+1475,The A Team,Ed Sheeran,258,2026-12-26 17:37:40
+1476,This Charming Man - 2011 Remaster,The Smiths,163,2026-12-26 17:34:33
+1477,Love Is A Battlefield,Pat Benatar,245,2026-12-26 17:29:51
+1478,People Are Strange,The Doors,130,2026-12-26 17:27:21
+1479,You Make Loving Fun,Fleetwood Mac,212,2026-12-26 17:23:18
+1480,I Started A Joke,Bee Gees,188,2026-12-26 17:19:42
+1481,As,George Michael,282,2026-12-26 17:14:18
+1482,ZITTI E BUONI,Måneskin,195,2026-12-26 17:10:34
+1483,Show Me Love,Robin S,252,2026-12-26 17:05:44
+1484,Every Little Thing She Does Is Magic,The Police,261,2026-12-26 17:00:45
+1485,This Is Not America (with The Pat Metheny Group) - 2014 Remaster,David Bowie,233,2026-12-26 16:56:17
+1486,Crazy,Seal,268,2026-12-26 16:51:09
+1487,Lessons In Love,Level 42,246,2026-12-26 16:46:27
+1488,Get Lucky (Radio Edit) [feat. Pharrell Williams and Nile Rodgers],Daft Punk,248,2026-12-26 16:41:42
+1489,Head Over Heels,Tears For Fears,256,2026-12-26 16:36:48
+1490,Take This Waltz,Leonard Cohen,358,2026-12-26 16:29:57
+1491,Theme from Harry's Game,Clannad,149,2026-12-26 16:27:06
+1492,What a Fool Believes,The Doobie Brothers,224,2026-12-26 16:22:49
+1493,Met De Vlam In De Pijp,Henk Wijngaard,189,2026-12-26 16:19:12
+1494,Calypso,John Denver,217,2026-12-26 16:15:02
+1495,Vogue,Madonna,317,2026-12-26 16:08:58
+1496,Fireflies,Owl City,228,2026-12-26 16:04:36
+1497,How You Gonna See Me Now,Alice Cooper,236,2026-12-26 16:00:05
+1498,Take Five,The Dave Brubeck Quartet,329,2026-12-26 15:53:47
+1499,Unchain My Heart,Joe Cocker,304,2026-12-26 15:47:57
+1500,24K Magic,Bruno Mars,226,2026-12-26 15:43:38
+1501,"Traffic - Original 12""",Tiësto,417,2026-12-26 15:35:38
+1502,Driver's Seat,Sniff 'n' The Tears,239,2026-12-26 15:31:03
+1503,About A Girl - Live,Nirvana,218,2026-12-26 15:26:53
+1504,Johnny B. Goode,Chuck Berry,162,2026-12-26 15:23:47
+1505,21 Guns,Green Day,321,2026-12-26 15:17:38
+1506,'t Dondert En 't Bliksemt,Guus Meeuwis,192,2026-12-26 15:13:57
+1507,Me Gustas Tu,Manu Chao,240,2026-12-26 15:09:22
+1508,Suzanne,Herman van Veen,239,2026-12-26 15:04:47
+1509,Ashes to Ashes - 2017 Remaster,David Bowie,266,2026-12-26 14:59:41
+1510,Don't Leave Me This Way (with Sarah Jane Morris),The Communards,271,2026-12-26 14:54:30
+1511,Are You Gonna Go My Way,Lenny Kravitz,212,2026-12-26 14:50:26
+1512,Calm After The Storm,The Common Linnets,213,2026-12-26 14:46:22
+1513,"Happy - From ""Despicable Me 2""",Pharrell Williams,233,2026-12-26 14:41:54
+1514,50 Ways to Leave Your Lover,Paul Simon,218,2026-12-26 14:37:44
+1515,"Tonight, Tonight",The Smashing Pumpkins,256,2026-12-26 14:32:50
+1516,Vlieg Met Me Mee - Live 1992,Paul de Leeuw,312,2026-12-26 14:26:52
+1517,Waarom Nou Jij,Marco Borsato,289,2026-12-26 14:21:19
+1518,I Knew You Were Waiting (For Me),George Michael,238,2026-12-26 14:16:46
+1519,Is This Love - 2018 Remaster,Whitesnake,284,2026-12-26 14:11:19
+1520,Wêr Bisto,Twarres,226,2026-12-26 14:06:58
+1521,An American Trilogy - Live at the Honolulu International Center,Elvis Presley,274,2026-12-26 14:01:44
+1522,The Wind Cries Mary,Jimi Hendrix,201,2026-12-26 13:57:53
+1523,You Rock My World,Michael Jackson,339,2026-12-26 13:51:24
+1524,Love & Hate,Michael Kiwanuka,427,2026-12-26 13:43:13
+1525,This Must Be the Place (Naive Melody) - 2005 Remaster,Talking Heads,296,2026-12-26 13:37:33
+1526,Have A Little Faith In Me,John Hiatt,242,2026-12-26 13:32:55
+1527,Lonesome Rider,Volbeat,245,2026-12-26 13:28:14
+1528,Nergens Goed Voor,De Dijk,262,2026-12-26 13:23:13
+1529,Sledgehammer,Peter Gabriel,314,2026-12-26 13:17:13
+1530,You Win Again,Bee Gees,241,2026-12-26 13:12:36
+1531,Ni**as In Paris,JAŸ-Z,219,2026-12-26 13:08:24
+1532,Best Song Ever,One Direction,200,2026-12-26 13:04:34
+1533,La Perla,ROSALÍA,196,2026-12-26 13:00:49
+1534,Lovely Day,Bill Withers,257,2026-12-26 12:55:54
+1535,Dear Mama,2Pac,280,2026-12-26 12:50:32
+1536,Streets of London,Ralph McTell,249,2026-12-26 12:45:46
+1537,Cry Baby,Janis Joplin,239,2026-12-26 12:41:12
+1538,Pour que tu m'aimes encore,Céline Dion,254,2026-12-26 12:36:20
+1539,Bend & Break,Keane,220,2026-12-26 12:32:07
+1540,Heathens,Twenty One Pilots,196,2026-12-26 12:28:22
+1541,Nine Million Bicycles,Katie Melua,195,2026-12-26 12:24:38
+1542,Free Fallin',Tom Petty,256,2026-12-26 12:19:44
+1543,Enola Gay,Orchestral Manoeuvres In The Dark,212,2026-12-26 12:15:39
+1544,The Rising,Bruce Springsteen,290,2026-12-26 12:10:06
+1545,We Don't Need Another Hero (Thunderdome),Tina Turner,255,2026-12-26 12:05:13
+1546,Nu Wij Niet Meer Praten,Jaap Reesema,192,2026-12-26 12:01:32
+1547,Drive,R.E.M.,271,2026-12-26 11:56:20
+1548,Une Belle Histoire/Een Mooi Verhaal,Paul de Leeuw,269,2026-12-26 11:51:11
+1549,Is Dat Nou Echt?,Bankzitters,149,2026-12-26 11:48:20
+1550,Magic,Coldplay,285,2026-12-26 11:42:53
+1551,The Air That I Breathe - 2008 Remaster,The Hollies,257,2026-12-26 11:37:57
+1552,The Drugs Don't Work,The Verve,305,2026-12-26 11:32:07
+1553,Beautiful People,Melanie,215,2026-12-26 11:28:00
+1554,You've Got The Love,Florence + The Machine,169,2026-12-26 11:24:46
+1555,Help! - Remastered 2009,The Beatles,140,2026-12-26 11:22:06
+1556,Through The Echoes,Paolo Nutini,221,2026-12-26 11:17:52
+1557,"Holding Out for a Hero - From ""Footloose"" Soundtrack",Bonnie Tyler,348,2026-12-26 11:11:11
+1558,'t Roeie Klied,Rowwen Hèze,217,2026-12-26 11:07:03
+1559,Believe,Cher,239,2026-12-26 11:02:28
+1560,Sailing,Christopher Cross,256,2026-12-26 10:57:34
+1561,The Way It Is,Bruce Hornsby and the Range,298,2026-12-26 10:51:52
+1562,Heaven Can Wait,Meat Loaf,281,2026-12-26 10:46:28
+1563,Schijn 'n Lichtje Op Mij,Drukwerk,238,2026-12-26 10:41:55
+1564,Torn,Natalie Imbruglia,245,2026-12-26 10:37:14
+1565,Snowman,Sia,166,2026-12-26 10:34:04
+1566,Whiskey In The Jar,Thin Lizzy,345,2026-12-26 10:27:27
+1567,We Didn't Start the Fire,Billy Joel,291,2026-12-26 10:21:53
+1568,Nur geträumt,Nena,223,2026-12-26 10:17:37
+1569,Born On The Bayou,Creedence Clearwater Revival,315,2026-12-26 10:11:35
+1570,Ga Dan!,Roxy Dekker,138,2026-12-26 10:08:56
+1571,Big Log - 2006 Remaster,Robert Plant,305,2026-12-26 10:03:06
+1572,Save Me,Queen,228,2026-12-26 09:58:44
+1573,Liverpool Rain,Racoon,268,2026-12-26 09:53:37
+1574,The Thrill Is Gone,B.B. King,325,2026-12-26 09:47:24
+1575,Talk,Coldplay,311,2026-12-26 09:41:26
+1576,Everybody Needs Somebody to Love,The Blues Brothers,203,2026-12-26 09:37:32
+1577,Sweet Sounds Of Heaven (feat. Lady Gaga),The Rolling Stones,443,2026-12-26 09:29:04
+1578,Spread Your Wings,Queen,274,2026-12-26 09:23:49
+1579,Wonderful Life,Black,288,2026-12-26 09:18:18
+1580,Anne,Herman van Veen,228,2026-12-26 09:13:56
+1581,N'Oubliez Jamais - Edit,Joe Cocker,283,2026-12-26 09:08:31
+1582,In Your Eyes,Peter Gabriel,328,2026-12-26 09:02:14
+1583,For Crying Out Loud,Meat Loaf,525,2026-12-26 08:52:11
+1584,The First Time Ever I Saw Your Face,Roberta Flack,261,2026-12-26 08:47:12
+1585,Talkin' Bout a Revolution,Tracy Chapman,162,2026-12-26 08:44:06
+1586,Pride and Joy,Stevie Ray Vaughan,220,2026-12-26 08:39:54
+1587,Don't You Want Me,The Human League,241,2026-12-26 08:35:18
+1588,Calling Elvis,Dire Straits,385,2026-12-26 08:27:55
+1589,Falling Slowly,Glen Hansard,244,2026-12-26 08:23:15
+1590,Pressure Makes Diamonds - 2020 Version,Danny Vera,211,2026-12-26 08:19:13
+1591,Somebody Will Know Someday,Cuby & The Blizzards,413,2026-12-26 08:11:18
+1592,Weather With You,Crowded House,224,2026-12-26 08:07:00
+1593,No Mercy,Racoon,167,2026-12-26 08:03:48
+1594,LUNCH,Billie Eilish,180,2026-12-26 08:00:22
+1595,Nickel For Goodbye,Racoon,232,2026-12-26 07:55:56
+1596,Watermelon Sugar,Harry Styles,174,2026-12-26 07:52:36
+1597,De Weg,Guus Meeuwis,266,2026-12-26 07:47:31
+1598,Suzie Q,Creedence Clearwater Revival,517,2026-12-26 07:37:36
+1599,Tom Traubert's Blues (Four Sheets To The Wind In Copenhagen),Tom Waits,399,2026-12-26 07:29:58
+1600,Take It to the Limit - 2013 Remaster,Eagles,287,2026-12-26 07:24:29
+1601,You're Still The One,Shania Twain,212,2026-12-26 07:20:25
+1602,Seven Wonders,Fleetwood Mac,213,2026-12-26 07:16:20
+1603,Alie,Normaal,181,2026-12-26 07:12:52
+1604,Gypsy,Fleetwood Mac,265,2026-12-26 07:07:48
+1605,Shut Up and Dance,WALK THE MOON,199,2026-12-26 07:03:59
+1606,Grow Old with Me,Tom Odell,183,2026-12-26 07:00:29
+1607,Time After Time,Cyndi Lauper,246,2026-12-26 06:55:47
+1608,Think,The Blues Brothers,196,2026-12-26 06:52:03
+1609,Devil Don't Care,DI-RECT,193,2026-12-26 06:48:21
+1610,Max,Paolo Conte,225,2026-12-26 06:44:03
+1611,I Just Might,Bruno Mars,213,2026-12-26 06:39:58
+1612,The Memory Remains,Metallica,279,2026-12-26 06:34:37
+1613,Everything She Wants,Wham!,303,2026-12-26 06:28:49
+1614,I'd Rather Go Blind,Etta James,157,2026-12-26 06:25:49
+1615,"Close to the Edge: i. The Solid Time of Change, ii. Total Mass Retain, iii. I Get up I Get Down, iv. Seasons of Man - 2025 Remaster",Yes,1123,2026-12-26 06:04:19
+1616,Roundabout,Yes,512,2026-12-26 05:54:30
+1617,I Will Survive (Lalala) - Radio Edit,Hermes House Band,267,2026-12-26 05:49:23
+1618,School's Out,Alice Cooper,210,2026-12-26 05:45:22
+1619,Live And Let Die,Guns N' Roses,183,2026-12-26 05:41:52
+1620,Jesus of Suburbia,Green Day,548,2026-12-26 05:31:22
+1621,It's Raining Men,The Weather Girls,325,2026-12-26 05:25:08
+1622,Home of the Brave,TOTO,408,2026-12-26 05:17:20
+1623,Pak Maar M'n Hand,Nick & Simon,212,2026-12-26 05:13:16
+1624,Come Take My Hand,2 Brothers On The 4th Floor,244,2026-12-26 05:08:36
+1625,Too Sweet,Hozier,251,2026-12-26 05:03:48
+1626,Disco Inferno,The Trammps,659,2026-12-26 04:51:10
+1627,That’s So True,Gracie Abrams,166,2026-12-26 04:47:59
+1628,As Tears Go By - (Original Single Mono Version),The Rolling Stones,165,2026-12-26 04:44:50
+1629,Can't Stop Loving You,Phil Collins,258,2026-12-26 04:39:53
+1630,Heyah Mama,K3,203,2026-12-26 04:36:00
+1631,Waitin' On A Sunny Day,Bruce Springsteen,259,2026-12-26 04:31:02
+1632,Breakthru,Queen,248,2026-12-26 04:26:17
+1633,Kan Ik Iets Voor Je Doen,De Dijk,200,2026-12-26 04:22:27
+1634,The Boys Are Back In Town,Thin Lizzy,267,2026-12-26 04:17:20
+1635,Down To The Waterline,Dire Straits,242,2026-12-26 04:12:42
+1636,Mercedes Benz,Janis Joplin,108,2026-12-26 04:10:39
+1637,One Word,Anouk,243,2026-12-26 04:05:59
+1638,Lost on You,LP,268,2026-12-26 04:00:51
+1639,Vluchten Kan Niet Meer,Frans Halsema,222,2026-12-26 03:56:36
+1640,Absolute Beginners - 2002 Remaster,David Bowie,338,2026-12-26 03:50:08
+1641,Maybe Tomorrow,Stereophonics,273,2026-12-26 03:44:55
+1642,Mull Of Kintyre,Wings,286,2026-12-26 03:39:26
+1643,An End Has a Start,Editors,226,2026-12-26 03:35:07
+1644,Girls Just Want to Have Fun,Cyndi Lauper,238,2026-12-26 03:30:33
+1645,He Ain't Heavy He's My Brother - 2003 Remaster,The Hollies,257,2026-12-26 03:25:38
+1646,Circles,Post Malone,215,2026-12-26 03:21:31
+1647,Little Talks,Of Monsters and Men,267,2026-12-26 03:16:25
+1648,I Am The Walrus,The Beatles,268,2026-12-26 03:11:17
+1649,Coming Up Roses,Harry Styles,249,2026-12-26 03:06:31
+1650,Quiero,Julio Iglesias,168,2026-12-26 03:03:17
+1651,Secret Garden,Bruce Springsteen,268,2026-12-26 02:58:09
+1652,The Next Episode,Dr. Dre,162,2026-12-26 02:55:04
+1653,You Are So Beautiful,Joe Cocker,160,2026-12-26 02:52:00
+1654,Twist in My Sobriety,Tanita Tikaram,292,2026-12-26 02:46:25
+1655,For Bitter Or Worse,Anouk,255,2026-12-26 02:41:32
+1656,Last Train to London,Electric Light Orchestra,273,2026-12-26 02:36:19
+1657,Best of You,Foo Fighters,255,2026-12-26 02:31:25
+1658,Something Just Like This,The Chainsmokers,248,2026-12-26 02:26:41
+1659,Long Cool Woman (In a Black Dress) - 1999 Remaster,The Hollies,199,2026-12-26 02:22:52
+1660,Ik Bun Moar Een Eenvoudige Boerenlul,Normaal,220,2026-12-26 02:18:39
+1661,Stukje Van Mij,MEAU,206,2026-12-26 02:14:43
+1662,Greatest Love of All,Whitney Houston,298,2026-12-26 02:09:01
+1663,It's The End Of The World As We Know It (And I Feel Fine),R.E.M.,247,2026-12-26 02:04:17
+1664,Het Is Koud Zonder Jou,Andre Hazes,247,2026-12-26 01:59:34
+1665,If You Could See Me Now,The Script,220,2026-12-26 01:55:22
+1666,Radio,Lana Del Rey,215,2026-12-26 01:51:15
+1667,Loser,Roxy Dekker,164,2026-12-26 01:48:07
+1668,Green Green Grass Of Home,Tom Jones,185,2026-12-26 01:44:35
+1669,The Wild Rover,The Dubliners,249,2026-12-26 01:39:49
+1670,1 Nacht Alleen,Doe Maar,240,2026-12-26 01:35:13
+1671,(I Just) Died In Your Arms,Cutting Crew,269,2026-12-26 01:30:04
+1672,It Ain't Over 'Til It's Over,Lenny Kravitz,243,2026-12-26 01:25:25
+1673,Wij Zullen Doorgaan - 1975 Single Version,Ramses Shaffy,264,2026-12-26 01:20:22
+1674,Hey Ya!,Outkast,235,2026-12-26 01:15:52
+1675,High and Dry,Radiohead,257,2026-12-26 01:10:56
+1676,Hopeless Wanderer,Mumford & Sons,308,2026-12-26 01:05:02
+1677,Where the Heart Is,HAEVN,233,2026-12-26 01:00:34
+1678,Zondag,Rob De Nijs,181,2026-12-26 00:57:06
+1679,Carry You Home,Alex Warren,167,2026-12-26 00:53:54
+1680,One Vision,Queen,310,2026-12-26 00:47:58
+1681,More Than Words,Extreme,334,2026-12-26 00:41:34
+1682,Rock With You,Michael Jackson,220,2026-12-26 00:37:21
+1683,In These Arms,Bon Jovi,319,2026-12-26 00:31:15
+1684,Nightporter,Japan,419,2026-12-26 00:23:13
+1685,Mr Bojangles,Robbie Williams,198,2026-12-26 00:19:26
+1686,Open Your Eyes,Guano Apes,188,2026-12-26 00:15:50
+1687,Afraid Of The Dark,Chef'Special,189,2026-12-26 00:12:14
+1688,Make Me Smile (Come up and See Me) - 2014 Remaster,Steve Harley,239,2026-12-26 00:07:39
+1689,Winter in Hamburg,Frank Boeijen Groep,318,2026-12-26 00:01:33
+1690,Dancing On My Own,Robyn,286,2026-12-25 23:56:05
+1691,Home Again,Michael Kiwanuka,212,2026-12-25 23:52:01
+1692,Cleanin' Out My Closet,Eminem,298,2026-12-25 23:46:18
+1693,7 Years,Lukas Graham,237,2026-12-25 23:41:46
+1694,"Free Fallin' - Live at the Nokia Theatre, Los Angeles, CA - December 2007",John Mayer,264,2026-12-25 23:36:43
+1695,Pinball Wizard,The Who,181,2026-12-25 23:33:15
+1696,Walking in Memphis,Marc Cohn,253,2026-12-25 23:28:25
+1697,Yesterday When I Was Young,Charles Aznavour,221,2026-12-25 23:24:11
+1698,Hold Me,The Teskey Brothers,188,2026-12-25 23:20:35
+1699,Jump Around,House Of Pain,215,2026-12-25 23:16:28
+1700,Right Down the Line,Gerry Rafferty,268,2026-12-25 23:11:21
+1701,Alles Is Liefde,BLØF,210,2026-12-25 23:07:20
+1702,Don't Answer Me (2024 Remaster),The Alan Parsons Project,252,2026-12-25 23:02:30
+1703,Human Touch,Bruce Springsteen,392,2026-12-25 22:55:00
+1704,Bad Liar,Imagine Dragons,261,2026-12-25 22:50:00
+1705,Like Toy Soldiers,Eminem,297,2026-12-25 22:44:19
+1706,Biko,Peter Gabriel,453,2026-12-25 22:35:39
+1707,Into the Mystic - 2013 Remaster,Van Morrison,206,2026-12-25 22:31:43
+1708,You Should Be Dancing,Bee Gees,256,2026-12-25 22:26:48
+1709,By the Way,Red Hot Chili Peppers,217,2026-12-25 22:22:39
+1710,Born To Be Wild,Steppenwolf,209,2026-12-25 22:18:38
+1711,Kalverliefde,Robert Long,234,2026-12-25 22:14:10
+1712,Surfin' U.S.A.,The Beach Boys,150,2026-12-25 22:11:17
+1713,One Moment in Time,Whitney Houston,285,2026-12-25 22:05:50
+1714,Happiness,Jonathan Jeremiah,182,2026-12-25 22:02:21
+1715,Give It Away,Red Hot Chili Peppers,283,2026-12-25 21:56:56
+1716,Espresso,Sabrina Carpenter,175,2026-12-25 21:53:35
+1717,Do It Again,Steely Dan,357,2026-12-25 21:46:44
+1718,Ms. Jackson,Outkast,271,2026-12-25 21:41:34
+1719,Start Me Up - Remastered 2009,The Rolling Stones,213,2026-12-25 21:37:29
+1720,Red Mij Niet - Single Edit,Maarten Van Roozendaal,270,2026-12-25 21:32:19
+1721,Pain and Misery,The Teskey Brothers,241,2026-12-25 21:27:42
+1722,You Can't Hurry Love - 2016 Remaster,Phil Collins,176,2026-12-25 21:24:20
+1723,Riddles,Kensington,209,2026-12-25 21:20:20
+1724,Summer Night City,ABBA,215,2026-12-25 21:16:14
+1725,I Don't Live Here Anymore (feat. Lucius),The War On Drugs,328,2026-12-25 21:09:57
+1726,Out of Space,The Prodigy,302,2026-12-25 21:04:10
+1727,Boogie Wonderland (with The Emotions),"Earth, Wind & Fire",288,2026-12-25 20:58:39
+1728,Hey There Delilah,Plain White T's,233,2026-12-25 20:54:12
+1729,Thank U,Alanis Morissette,259,2026-12-25 20:49:14
+1730,Mooi,Marco Borsato,315,2026-12-25 20:43:12
+1731,Proosten,Guus Meeuwis,232,2026-12-25 20:38:45
+1732,Natural,Imagine Dragons,189,2026-12-25 20:35:08
+1733,Appleknockers Flophouse,Cuby & The Blizzards,151,2026-12-25 20:32:15
+1734,7 Seconds (feat. Neneh Cherry),Youssou N'Dour,306,2026-12-25 20:26:23
+1735,It's A Beautiful Day,Queen,153,2026-12-25 20:23:28
+1736,Up Around The Bend,Creedence Clearwater Revival,161,2026-12-25 20:20:22
+1737,Summertime,Brainbox,263,2026-12-25 20:15:20
+1738,Reünie,Snelle,172,2026-12-25 20:12:03
+1739,Stuck In The Middle With You,Stealers Wheel,209,2026-12-25 20:08:03
+1740,Sammy,Ramses Shaffy,135,2026-12-25 20:05:28
+1741,Luka,Suzanne Vega,232,2026-12-25 20:01:01
+1742,Just Say Yes,Snow Patrol,281,2026-12-25 19:55:38
+1743,Hall of Fame (feat. will.i.am),The Script,203,2026-12-25 19:51:45
+1744,Vrij Zijn,Marco Borsato,238,2026-12-25 19:47:11
+1745,Do I Ever,Kensington,204,2026-12-25 19:43:17
+1746,Shoes Of Lightning,Racoon,220,2026-12-25 19:39:04
+1747,"Gute Nacht, Freunde",Reinhard Mey,171,2026-12-25 19:35:47
+1748,Goodbye My Lover,James Blunt,259,2026-12-25 19:30:50
+1749,Long As I Can See The Light,Creedence Clearwater Revival,211,2026-12-25 19:26:47
+1750,No Limit,2 Unlimited,224,2026-12-25 19:22:30
+1751,Hide In Your Shell,Supertramp,410,2026-12-25 19:14:39
+1752,Homeward Bound,Simon & Garfunkel,153,2026-12-25 19:11:43
+1753,Fast Car,Luke Combs,265,2026-12-25 19:06:38
+1754,Licht Uit,The Opposites,191,2026-12-25 19:02:59
+1755,Dreamer,Ozzy Osbourne,285,2026-12-25 18:57:32
+1756,25 or 6 to 4,Chicago,293,2026-12-25 18:51:55
+1757,Raise Your Glass,P!nk,203,2026-12-25 18:48:02
+1758,Royals,Lorde,190,2026-12-25 18:44:24
+1759,Wereld Zonder Jou,Marco Borsato,236,2026-12-25 18:39:52
+1760,Peter Gunn Theme,"Emerson, Lake & Palmer",217,2026-12-25 18:35:44
+1761,Tumble and Fall,JOHAN,209,2026-12-25 18:31:44
+1762,Father & Friend,Alain Clark,256,2026-12-25 18:26:50
+1763,Take Me Home - 2016 Remaster,Phil Collins,354,2026-12-25 18:20:03
+1764,willow,Taylor Swift,215,2026-12-25 18:15:57
+1765,Kwijt,Froukje,171,2026-12-25 18:12:40
+1766,Maneater,Daryl Hall & John Oates,272,2026-12-25 18:07:27
+1767,We Are The World,U.S.A. For Africa,427,2026-12-25 17:59:16
+1768,Rubber Band Man (with Hozier),Mumford & Sons,218,2026-12-25 17:55:05
+1769,The Monster,Eminem,250,2026-12-25 17:50:18
+1770,T.N.T.,AC/DC,215,2026-12-25 17:46:11
+1771,Nen Amerikaan,Boh Foi Toch,187,2026-12-25 17:42:36
+1772,Sparks,Coldplay,227,2026-12-25 17:38:15
+1773,Sunrise,Norah Jones,201,2026-12-25 17:34:25
+1774,Walking On The Moon,The Police,301,2026-12-25 17:28:39
+1775,Once Upon A Time In The West,Dire Straits,324,2026-12-25 17:22:27
+1776,Dakota,Stereophonics,297,2026-12-25 17:16:45
+1777,In Dreams,Roy Orbison,171,2026-12-25 17:13:29
+1778,Ik Wil Alleen Maar Zwemmen,Spinvis,228,2026-12-25 17:09:07
+1779,I Can't Make You Love Me - Studio Version,George Michael,321,2026-12-25 17:02:58
+1780,Het midden,Pommelien Thijs,161,2026-12-25 16:59:53
+1781,Every Time I Think of You,The Babys,239,2026-12-25 16:55:18
+1782,Yellow Submarine,The Beatles,159,2026-12-25 16:52:15
+1783,The Racing Rats,Editors,258,2026-12-25 16:47:19
+1784,Time Is On My Side - (Original Single Mono Version),The Rolling Stones,172,2026-12-25 16:44:02
+1785,Tuesday Afternoon (Forever Afternoon) - Edit Single Version,The Moody Blues,242,2026-12-25 16:39:24
+1786,Why'd You Only Call Me When You're High?,Arctic Monkeys,161,2026-12-25 16:36:19
+1787,"(I've Had) The Time Of My Life - From ""Dirty Dancing"" Soundtrack",Bill Medley,290,2026-12-25 16:30:45
+1788,P.Y.T. (Pretty Young Thing),Michael Jackson,238,2026-12-25 16:26:12
+1789,Een Meisje Van 16,André van Duin,211,2026-12-25 16:22:09
+1790,Someday,The Strokes,184,2026-12-25 16:18:38
+1791,Geen Kind Meer,Karin Bloemen,263,2026-12-25 16:13:35
+1792,Rapper's Delight,The Sugarhill Gang,236,2026-12-25 16:09:04
+1793,Nescio,Nits,287,2026-12-25 16:03:34
+1794,Atje Voor De Sfeer,Rene Karst,198,2026-12-25 15:59:46
+1795,Photograph,Ed Sheeran,259,2026-12-25 15:54:49
+1796,Cold as Ice,Foreigner,203,2026-12-25 15:50:55
+1797,Mad World,Tears For Fears,215,2026-12-25 15:46:48
+1798,Alles Wordt Beter,Emma Heesters,191,2026-12-25 15:43:08
+1799,Hemel Valt,Typhoon,161,2026-12-25 15:40:03
+1800,Rasputin,Boney M.,221,2026-12-25 15:35:50
+1801,Maggie May,Rod Stewart,350,2026-12-25 15:29:07
+1802,Sing For The Moment,Eminem,340,2026-12-25 15:22:37
+1803,Drive,The Cars,234,2026-12-25 15:18:08
+1804,Food For Thought - Live,UB40,281,2026-12-25 15:12:45
+1805,Remedy,The Black Crowes,323,2026-12-25 15:06:34
+1806,All You Need Is Love - Remastered 2015,The Beatles,228,2026-12-25 15:02:12
+1807,Midnight City,M83,244,2026-12-25 14:57:32
+1808,Times Were When,The Cats,191,2026-12-25 14:53:52
+1809,Hello,Lionel Richie,247,2026-12-25 14:49:09
+1810,Diane,Therapy?,300,2026-12-25 14:43:25
+1811,New York Minute - Remastered 2025,Don Henley,398,2026-12-25 14:35:47
+1812,Bloodbuzz Ohio,The National,276,2026-12-25 14:30:30
+1813,I'll Be Over You,TOTO,230,2026-12-25 14:26:07
+1814,Love Is All,Roger Glover,195,2026-12-25 14:22:23
+1815,Man On The Moon,Kingfishr,159,2026-12-25 14:19:20
+1816,Memories,Within Temptation,231,2026-12-25 14:14:55
+1817,The Way We Were,Barbra Streisand,211,2026-12-25 14:10:52
+1818,Burning Heart,Vandenberg,251,2026-12-25 14:06:04
+1819,The Wild Places,Duncan Browne,361,2026-12-25 13:59:09
+1820,Toxic,Britney Spears,199,2026-12-25 13:55:21
+1821,Met Hart En Ziel,Tröckener Kecks,226,2026-12-25 13:51:01
+1822,White Horse,Chris Stapleton,268,2026-12-25 13:45:53
+1823,Don't Bring Me Down,Electric Light Orchestra,243,2026-12-25 13:41:14
+1824,Ben Ik Te Min,Armand,208,2026-12-25 13:37:15
+1825,We All Stand Together - 2020 Remaster,Paul McCartney,266,2026-12-25 13:32:09
+1826,Blijf Bij Mij,Andre Hazes,241,2026-12-25 13:27:32
+1827,Fat Bottomed Girls,Queen,257,2026-12-25 13:22:36
+1828,Give Up Your Guns,The Buoys,257,2026-12-25 13:17:41
+1829,Euphoria,Loreen,214,2026-12-25 13:13:35
+1830,Adore You,Harry Styles,207,2026-12-25 13:09:37
+1831,If You Don't Know Me by Now - 2008 Remaster,Simply Red,204,2026-12-25 13:05:43
+1832,Purple Haze,Jimi Hendrix,171,2026-12-25 13:02:27
+1833,Hart Van Mijn Gevoel,De Kast,269,2026-12-25 12:57:18
+1834,Pink + White,Frank Ocean,185,2026-12-25 12:53:46
+1835,Bombtrack,Rage Against The Machine,243,2026-12-25 12:49:06
+1836,Something In The Way,Nirvana,232,2026-12-25 12:44:39
+1837,Sukkel Voor De Liefde,The Opposites,208,2026-12-25 12:40:41
+1838,Lost,Frank Ocean,234,2026-12-25 12:36:12
+1839,Mary Jane's Last Dance,Tom Petty and the Heartbreakers,274,2026-12-25 12:30:57
+1840,Born to Be Alive - The Original,Patrick Hernandez,188,2026-12-25 12:27:21
+1841,cowboy like me,Taylor Swift,275,2026-12-25 12:22:05
+1842,Waterloo Sunset,The Kinks,195,2026-12-25 12:18:22
+1843,Hunting High and Low,a-ha,229,2026-12-25 12:13:59
+1844,Can't Stand Losing You,The Police,179,2026-12-25 12:10:34
+1845,Lost Without You,Krezip,195,2026-12-25 12:06:50
+1846,Beautiful Goodbye,Amanda Marshall,317,2026-12-25 12:00:45
+1847,Dancing in the Street - 2002 Remaster,David Bowie,205,2026-12-25 11:56:50
+1848,I Would Die 4 U,Prince,170,2026-12-25 11:53:35
+1849,My Baby Just Cares for Me (2013 - Remaster),Nina Simone,216,2026-12-25 11:49:27
+1850,Supermarket Flowers,Ed Sheeran,221,2026-12-25 11:45:13
+1851,Stop Crying Your Heart Out,Oasis,303,2026-12-25 11:39:25
+1852,You Could Be Mine,Guns N' Roses,344,2026-12-25 11:32:50
+1853,Run Like Hell,Pink Floyd,263,2026-12-25 11:27:47
+1854,Ruby Tuesday,The Rolling Stones,196,2026-12-25 11:24:02
+1855,Everything Now,Arcade Fire,303,2026-12-25 11:18:14
+1856,Kiss,Prince,226,2026-12-25 11:13:54
+1857,Cruel Summer,Taylor Swift,178,2026-12-25 11:10:29
+1858,Long Train Runnin',The Doobie Brothers,207,2026-12-25 11:06:30
+1859,Blank Space (Taylor's Version),Taylor Swift,232,2026-12-25 11:02:04
+1860,Be the One,Dua Lipa,203,2026-12-25 10:58:11
+1861,Annabel,Hans De Booij,213,2026-12-25 10:54:07
+1862,Mijn Vlakke Land,Jacques Brel,173,2026-12-25 10:50:48
+1863,When You Say Nothing At All,Ronan Keating,257,2026-12-25 10:45:53
+1864,(You're The) Devil in Disguise,Elvis Presley,140,2026-12-25 10:43:12
+1865,Tous les mêmes,Stromae,211,2026-12-25 10:39:10
+1866,Learning To Fly,Tom Petty and the Heartbreakers,242,2026-12-25 10:34:31
+1867,All My Life,Foo Fighters,263,2026-12-25 10:29:29
+1868,Rockin' All Over The World,Status Quo,215,2026-12-25 10:25:21
+1869,I Won't Let You Down,Ph.D.,229,2026-12-25 10:20:58
+1870,Weekend Love,Golden Earring,255,2026-12-25 10:16:05
+1871,Can You Feel the Love Tonight - End Title,Elton John,241,2026-12-25 10:11:28
+1872,No Surrender,Bruce Springsteen,242,2026-12-25 10:06:49
+1873,Kwijt,Suzan & Freek,196,2026-12-25 10:03:04
+1874,I Can't Make You Love Me,Bonnie Raitt,333,2026-12-25 09:56:42
+1875,Catch The Rainbow,Rainbow,396,2026-12-25 09:49:06
+1876,Ken Je Dat Gevoel,Suzan & Freek,172,2026-12-25 09:45:49
+1877,Remember the Time,Michael Jackson,240,2026-12-25 09:41:13
+1878,Riptide,Vance Joy,204,2026-12-25 09:37:18
+1879,Rearviewmirror - Remastered,Pearl Jam,283,2026-12-25 09:31:53
+1880,Always On My Mind,Willie Nelson,213,2026-12-25 09:27:48
+1881,Don't You Worry Child (feat. John Martin) - Radio Edit,Swedish House Mafia,213,2026-12-25 09:23:43
+1882,Fire,Floor Jansen,209,2026-12-25 09:19:43
+1883,World of Hurt,Ilse DeLange,234,2026-12-25 09:15:14
+1884,Starboy,The Weeknd,230,2026-12-25 09:10:49
+1885,Animals,Martin Garrix,304,2026-12-25 09:05:00
+1886,Is It a Crime,Sade,382,2026-12-25 08:57:41
+1887,Prikkebeen,Boudewijn de Groot,253,2026-12-25 08:52:51
+1888,Blue Hotel,Chris Isaak,193,2026-12-25 08:49:09
+1889,Love On The Rocks,Neil Diamond,216,2026-12-25 08:45:01
+1890,Als De Zon Schijnt,André van Duin,152,2026-12-25 08:42:07
+1891,Kold bloed,Bökkers,167,2026-12-25 08:38:55
+1892,Bobby Jean,Bruce Springsteen,228,2026-12-25 08:34:33
+1893,Unbeschreiblich Weiblich,Nina Hagen,210,2026-12-25 08:30:32
+1894,Toveren,Herman van Veen,206,2026-12-25 08:26:36
+1895,ALL MY LOVE,Coldplay,223,2026-12-25 08:22:20
+1896,Mmm Mmm Mmm Mmm,Crash Test Dummies,235,2026-12-25 08:17:50
+1897,Nutbush City Limits,Ike & Tina Turner,182,2026-12-25 08:14:21
+1898,Won't Get Fooled Again - Original Album Version,The Who,511,2026-12-25 08:04:33
+1899,Relax (Come Fighting),Frankie Goes To Hollywood,237,2026-12-25 08:00:01
+1900,Shake It Out,Florence + The Machine,278,2026-12-25 07:54:42
+1901,More Than This,Roxy Music,271,2026-12-25 07:49:32
+1902,Don't Go Breaking My Heart,Elton John,275,2026-12-25 07:44:15
+1903,Jan Klaassen De Trompetter,Rob De Nijs,193,2026-12-25 07:40:34
+1904,Praise You,Fatboy Slim,323,2026-12-25 07:34:22
+1905,Binnen,Marco Borsato,275,2026-12-25 07:29:07
+1906,Grace Kelly,MIKA,188,2026-12-25 07:25:31
+1907,Keep Your Head Up,Ben Howard,265,2026-12-25 07:20:27
+1908,Every Teardrop Is a Waterfall,Coldplay,241,2026-12-25 07:15:50
+1909,Training Season,Dua Lipa,209,2026-12-25 07:11:49
+1910,Even Aan Mijn Moeder Vragen,Bloem,185,2026-12-25 07:08:17
+1911,Run To The Water,Live,268,2026-12-25 07:03:09
+1912,Vas-y (Ga Maar),Suzan & Freek,186,2026-12-25 06:59:35
+1913,Satisfyer,Roxy Dekker,121,2026-12-25 06:57:15
+1914,Panama,Van Halen,213,2026-12-25 06:53:11
+1915,Je Loog Tegen Mij,Drukwerk,206,2026-12-25 06:49:14
+1916,DARE,Gorillaz,214,2026-12-25 06:45:09
+1917,Livin' Thing,Electric Light Orchestra,212,2026-12-25 06:41:05
+1918,Fire and Rain,James Taylor,201,2026-12-25 06:37:15
+1919,Stay,Rihanna,241,2026-12-25 06:32:38
+1920,Fairground,Simply Red,267,2026-12-25 06:27:32
+1921,Heaven,Niall Horan,186,2026-12-25 06:23:58
+1922,De Soldaat,Nick & Simon,165,2026-12-25 06:20:49
+1923,"San Quentin - Live at San Quentin State Prison, San Quentin, CA - February 1969",Johnny Cash,228,2026-12-25 06:16:27
+1924,Telephone,Lady Gaga,221,2026-12-25 06:12:14
+1925,The Power of Love,Céline Dion,342,2026-12-25 06:05:40
+1926,Ain't No Mountain High Enough,Marvin Gaye,152,2026-12-25 06:02:46
+1927,Sure Know Something,KISS,242,2026-12-25 05:58:08
+1928,I Heard It Through The Grapevine,Marvin Gaye,194,2026-12-25 05:54:25
+1929,Cold,Chris Stapleton,310,2026-12-25 05:48:29
+1930,Love Me Tender,Elvis Presley,162,2026-12-25 05:45:23
+1931,Eloise,Barry Ryan,345,2026-12-25 05:38:46
+1932,Hung Up,Madonna,338,2026-12-25 05:32:18
+1933,What's My Age Again?,blink-182,148,2026-12-25 05:29:28
+1934,Famous Blue Raincoat,Leonard Cohen,316,2026-12-25 05:23:25
+1935,Spicks And Specks,Bee Gees,172,2026-12-25 05:20:08
+1936,The Cross,Prince,286,2026-12-25 05:14:40
+1937,Will You Be There,Michael Jackson,459,2026-12-25 05:05:52
+1938,Turning Tables,Adele,250,2026-12-25 05:01:05
+1939,Dancing with Tears in My Eyes,Ultravox,244,2026-12-25 04:56:25
+1940,My Friend,DI-RECT,241,2026-12-25 04:51:48
+1941,La Vie Est Belle,Diggy Dex,219,2026-12-25 04:47:36
+1942,Right Next Door (Because Of Me),The Robert Cray Band,362,2026-12-25 04:40:40
+1943,Thank God It's Christmas,Queen,262,2026-12-25 04:35:39
+1944,Slaap Lekker (Fantastig Toch) - Diggy Dexx Remix,Eva De Roovere,223,2026-12-25 04:31:23
+1945,Moondance - 2013 Remaster,Van Morrison,274,2026-12-25 04:26:08
+1946,Hollereer,De Jeugd Van Tegenwoordig,346,2026-12-25 04:19:30
+1947,Uptown Girl,Billy Joel,198,2026-12-25 04:15:42
+1948,Brilliant Disguise,Bruce Springsteen,257,2026-12-25 04:10:47
+1949,Run the World (Girls),Beyoncé,236,2026-12-25 04:06:16
+1950,Black Dog - Remaster,Led Zeppelin,295,2026-12-25 04:00:36
+1951,Tie Your Mother Down,Queen,289,2026-12-25 03:55:04
+1952,She's The One,Robbie Williams,258,2026-12-25 03:50:07
+1953,"Irgendwie, irgendwo, irgendwann",Nena,249,2026-12-25 03:45:21
+1954,Automatisch,FLEMMING,166,2026-12-25 03:42:11
+1955,Breakeven,The Script,261,2026-12-25 03:37:10
+1956,Ik Hou Van Mij,Harrie Jekkers,155,2026-12-25 03:34:12
+1957,Overture,The Who,320,2026-12-25 03:28:05
+1958,Kissing a Fool - Remastered,George Michael,275,2026-12-25 03:22:48
+1959,Fool To Cry - Remastered 2009,The Rolling Stones,305,2026-12-25 03:16:57
+1960,Als De Morgen Is Gekomen,Jan Smit,176,2026-12-25 03:13:35
+1961,Mensch,Herbert Grönemeyer,270,2026-12-25 03:08:24
+1962,8 Mile,Eminem,359,2026-12-25 03:01:31
+1963,Als Je Wint,Herman Brood,222,2026-12-25 02:57:17
+1964,It's a Long Way to the Top (If You Wanna Rock 'N' Roll),AC/DC,302,2026-12-25 02:51:29
+1965,La Vie en rose,Grace Jones,448,2026-12-25 02:42:54
+1966,I Sat by the Ocean,Queens of the Stone Age,236,2026-12-25 02:38:24
+1967,Tijd Genoeg,Doe Maar,247,2026-12-25 02:33:39
+1968,Need You Now,Lady A,236,2026-12-25 02:29:08
+1969,On Top Of The World,Imagine Dragons,192,2026-12-25 02:25:27
+1970,Never Going Back Again - 2004 Remaster,Fleetwood Mac,134,2026-12-25 02:22:53
+1971,Return to Sender,Elvis Presley,128,2026-12-25 02:20:25
+1972,Love Her Madly,The Doors,198,2026-12-25 02:16:37
+1973,Sk8er Boi,Avril Lavigne,204,2026-12-25 02:12:43
+1974,Faded,Alan Walker,213,2026-12-25 02:08:38
+1975,Guitar Man,Elvis Presley,141,2026-12-25 02:05:56
+1976,Little Green Bag,George Baker Selection,267,2026-12-25 02:00:49
+1977,San Francisco (Be Sure to Wear Some Flowers In Your Hair),Scott McKenzie,179,2026-12-25 01:57:24
+1978,Blue Suede Shoes,Elvis Presley,122,2026-12-25 01:55:03
+1979,Love On The Brain,Rihanna,224,2026-12-25 01:50:46
+1980,WE PRAY,Coldplay,233,2026-12-25 01:46:18
+1981,Kokomo,The Beach Boys,218,2026-12-25 01:42:08
+1982,"Don't Think Twice, It's All Right",Bob Dylan,221,2026-12-25 01:37:54
+1983,Passie,Clouseau,303,2026-12-25 01:32:06
+1984,Honesty,Billy Joel,234,2026-12-25 01:27:37
+1985,Out In The Fields,Gary Moore,258,2026-12-25 01:22:41
+1986,The Bitch Is Back,Elton John,224,2026-12-25 01:18:24
+1987,Counting Stars,OneRepublic,257,2026-12-25 01:13:28
+1988,You Don't Fool Me,Queen,325,2026-12-25 01:07:15
+1989,You've Got a Friend,James Taylor,269,2026-12-25 01:02:06
+1990,Addicted To You,Avicii,148,2026-12-25 00:59:16
+1991,Racing in the Street,Bruce Springsteen,416,2026-12-25 00:51:17
+1992,Zombie,YUNGBLUD,247,2026-12-25 00:46:33
+1993,Pumped Up Kicks,Foster The People,240,2026-12-25 00:41:58
+1994,Last Dance,Donna Summer,297,2026-12-25 00:36:17
+1995,★,David Bowie,598,2026-12-25 00:24:50
+1996,Sausolito Summernight,Diesel,307,2026-12-25 00:18:58
+1997,True,Spandau Ballet,365,2026-12-25 00:11:58
+1998,The Devil's Son,Danny Vera,214,2026-12-25 00:07:52
+1999,Nathalie,Gilbert Bécaud,246,2026-12-25 00:03:10
+2000,Touch Me,The Doors,190,2026-12-25 00:00:00
